@@ -21,10 +21,10 @@
   "privacy_title": "Encrypted before upload",
   "privacy_copy": "Only your backup password can unlock your private cloud copy.",
   "restore_title": "Find the photo you need.",
-  "restore_copy": "Choose a backup date, then open its folders in File Explorer. Download just the photos or folders you want.",
-  "restore_extra": "On Windows PCs without Explorer support, use Save a copy in the app.",
+  "restore_copy": "Choose a backup date, follow the folders and open a photo to preview it. Use Save a copy to restore it.",
+  "restore_extra": "Use Open in File Explorer to browse the same backup in Windows.",
   "restore_alt": "The app's Cloud photos window with sample folders and images and an Open in File Explorer button.",
-  "themes_title": "Four illustrated themes.",
+  "themes_title": "Three illustrated themes.",
   "themes_copy": "Choose a scene in Settings and watch it change as your backup progresses.",
   "theme_house": "Little house",
   "theme_paper": "Paper album",
@@ -36,5 +36,7 @@
   "setup_step_two": "Select the gear and load your setup profile, or enter your Backblaze B2 details.",
   "setup_step_three": "Link your photo folder and save. Try restoring a photo after your first backup.",
   "release_notes": "Release notes",
-  "credits": "Artwork credits"
+  "credits": "Artwork credits",
+  "caption_app": "Photo Backup",
+  "caption_photos": "Cloud photos"
 }

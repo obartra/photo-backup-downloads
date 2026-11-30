@@ -71,7 +71,8 @@ figure, h1, h2, p { margin: 0; }
 .restore-stage .mini-mark::before { background: #e9edf0; }
 
 .themes { padding-block: 0 83px; }
-.theme-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 15px; margin-block: 24px 0; }
+.theme-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; margin-block: 24px 0; }
+html[lang="ca-ES"] .theme-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .theme-grid li { overflow: hidden; border: 1px solid var(--line); border-radius: 11px; background: #fcf8ee; }
 .theme-grid img { aspect-ratio: 467 / 305; object-fit: cover; }
 .theme-grid span { display: block; padding: 11px 13px; font-size: .92rem; font-weight: 680; }
@@ -106,7 +107,7 @@ figure, h1, h2, p { margin: 0; }
   .hero-stage { padding: 20px; }
   .benefits ul { grid-template-columns: 1fr; gap: 18px; padding-block: 24px; }
   .restore { gap: 21px; padding-block: 45px; }
-  .theme-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .theme-grid, html[lang="ca-ES"] .theme-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
   .themes { padding-bottom: 42px; }
   .setup-grid { gap: 24px; padding-block: 35px; }
   .locale nav { max-width: calc(100vw - 36px); overflow-wrap: anywhere; }

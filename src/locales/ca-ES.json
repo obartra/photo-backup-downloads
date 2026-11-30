@@ -21,8 +21,8 @@
   "privacy_title": "Xifra les fotos abans de pujar-les",
   "privacy_copy": "La contrasenya de la còpia et permet obrir-la.",
   "restore_title": "Retroba la foto que busques.",
-  "restore_copy": "Tria la data d’una còpia i obre’n les carpetes a l’Explorador de fitxers. Baixa les fotos o carpetes que necessites.",
-  "restore_extra": "Si el teu Windows no ho permet, fes servir Desa una còpia dins de l’aplicació.",
+  "restore_copy": "Tria la data d’una còpia, obre les carpetes i mira la foto que busques. Prem Desa una còpia per recuperar-la.",
+  "restore_extra": "També pots prémer Obre a l’Explorador de fitxers per veure la mateixa còpia a Windows.",
   "restore_alt": "Finestra amb carpetes i fotos de mostra i el botó Obre a l’Explorador de fitxers.",
   "themes_title": "Quatre temes il·lustrats.",
   "themes_copy": "Tria una escena als ajustos i mira com canvia mentre es fa la còpia.",
@@ -36,5 +36,7 @@
   "setup_step_two": "Prem la roda dentada i carrega el perfil o introdueix les dades de Backblaze B2.",
   "setup_step_three": "Enllaça la carpeta de fotos i desa els ajustos. Després de la primera còpia, prova de recuperar una foto.",
   "release_notes": "Novetats de la versió",
-  "credits": "Crèdits de les il·lustracions"
+  "credits": "Crèdits de les il·lustracions",
+  "caption_app": "Còpia al núvol",
+  "caption_photos": "Fotos al núvol"
 }

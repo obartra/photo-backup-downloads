@@ -21,10 +21,10 @@
   "privacy_title": "Cifra las fotos antes de subirlas",
   "privacy_copy": "La contraseña de la copia te permite abrirla.",
   "restore_title": "Encuentra la foto que buscas.",
-  "restore_copy": "Elige la fecha de una copia y abre sus carpetas en el Explorador de archivos. Descarga las fotos o carpetas que necesites.",
-  "restore_extra": "Si tu equipo no admite la integración con el Explorador, usa Guardar una copia en la aplicación.",
+  "restore_copy": "Elige la fecha de una copia, abre las carpetas y mira la foto que buscas. Usa Guardar una copia para recuperarla.",
+  "restore_extra": "También puedes usar Abrir en el Explorador de archivos para ver la misma copia en Windows.",
   "restore_alt": "Ventana con carpetas, fotos de ejemplo y el botón Abrir en el Explorador de archivos.",
-  "themes_title": "Cuatro temas ilustrados.",
+  "themes_title": "Tres temas ilustrados.",
   "themes_copy": "Elige una escena en Ajustes y mira cómo cambia mientras se hace la copia.",
   "theme_house": "Casita roja",
   "theme_paper": "Álbum de papel",
@@ -36,5 +36,7 @@
   "setup_step_two": "Pulsa el engranaje y carga tu perfil o introduce los datos de Backblaze B2.",
   "setup_step_three": "Vincula la carpeta de fotos y guarda los ajustes. Prueba a recuperar una foto tras la primera copia.",
   "release_notes": "Novedades de la versión",
-  "credits": "Créditos de las ilustraciones"
+  "credits": "Créditos de las ilustraciones",
+  "caption_app": "Copia de fotos",
+  "caption_photos": "Fotos en la nube"
 }

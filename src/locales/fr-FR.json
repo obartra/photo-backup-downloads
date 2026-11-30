@@ -21,10 +21,10 @@
   "privacy_title": "Chiffre les photos avant l’envoi",
   "privacy_copy": "Votre mot de passe de sauvegarde déverrouille votre copie privée.",
   "restore_title": "Retrouvez la photo que vous cherchez.",
-  "restore_copy": "Choisissez une date de sauvegarde, puis ouvrez ses dossiers dans l’Explorateur de fichiers. Téléchargez les photos ou dossiers dont vous avez besoin.",
-  "restore_extra": "Si votre PC ne prend pas en charge l’intégration à l’Explorateur, utilisez Enregistrer une copie dans l’application.",
+  "restore_copy": "Choisissez une date, parcourez les dossiers et ouvrez une photo pour la voir. Cliquez sur Enregistrer une copie pour la récupérer.",
+  "restore_extra": "Le bouton Ouvrir dans l’Explorateur de fichiers affiche la même sauvegarde dans Windows.",
   "restore_alt": "Fenêtre montrant des dossiers, des photos d’exemple et le bouton Ouvrir dans l’Explorateur de fichiers.",
-  "themes_title": "Quatre thèmes illustrés.",
+  "themes_title": "Trois thèmes illustrés.",
   "themes_copy": "Choisissez une scène dans les réglages et regardez-la évoluer au fil de la sauvegarde.",
   "theme_house": "Petite maison",
   "theme_paper": "Album en papier",
@@ -36,5 +36,7 @@
   "setup_step_two": "Cliquez sur la roue dentée et chargez votre profil ou saisissez vos identifiants Backblaze B2.",
   "setup_step_three": "Associez votre dossier photo et enregistrez. Essayez de récupérer une photo après la première sauvegarde.",
   "release_notes": "Notes de version",
-  "credits": "Crédits des illustrations"
+  "credits": "Crédits des illustrations",
+  "caption_app": "Sauvegarde de photos",
+  "caption_photos": "Photos dans le cloud"
 }
