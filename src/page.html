@@ -8,12 +8,13 @@
   <title>$page_title</title>
   <link rel="canonical" href="$canonical">
   $alternates
+  <link rel="icon" href="${assets}photo-backup.ico">
   <link rel="stylesheet" href="${assets}style.css">
 </head>
 <body>
   <a class="skip" href="#main">$skip</a>
   <header class="site-header frame">
-    <a class="brand" href="$home"><span class="brand-mark" aria-hidden="true"><i></i></span>$brand</a>
+    <a class="brand" href="$home"><span class="brand-mark" aria-hidden="true"></span>$brand</a>
     <nav class="site-nav" aria-label="$navigation">
       <a href="#restore">$nav_restore</a>
       <a href="#setup">$nav_setup</a>
@@ -79,11 +80,14 @@
           <p>$setup_requirements</p>
           <a class="download" href="$download_url">$download <span aria-hidden="true">↓</span></a>
         </div>
-        <ol>
-          <li>$setup_step_one</li>
-          <li>$setup_step_two</li>
-          <li>$setup_step_three</li>
-        </ol>
+        <div>
+          <ol>
+            <li>$setup_step_one</li>
+            <li>$setup_step_two</li>
+            <li>$setup_step_three</li>
+          </ol>
+          <p>$setup_uninstall</p>
+        </div>
       </div>
     </section>
   </main>

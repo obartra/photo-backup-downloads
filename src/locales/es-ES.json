@@ -38,5 +38,6 @@
   "release_notes": "Novedades de la versión",
   "credits": "Créditos de las ilustraciones",
   "caption_app": "Copia de fotos",
-  "caption_photos": "Fotos en la nube"
+  "caption_photos": "Fotos en la nube",
+  "setup_uninstall": "Para quitar la aplicación, abre Uninstall.cmd desde el ZIP extraído."
 }
