@@ -39,5 +39,5 @@
   "credits": "Artwork credits",
   "caption_app": "Photo Backup",
   "caption_photos": "Cloud photos",
-  "setup_uninstall": "To remove the app, run Uninstall.cmd from the extracted ZIP."
+  "setup_uninstall": "To remove Photo Backup, open Windows Settings, then Apps and Installed apps."
 }

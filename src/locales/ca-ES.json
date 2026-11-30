@@ -39,5 +39,5 @@
   "credits": "Crèdits de les il·lustracions",
   "caption_app": "Còpia al núvol",
   "caption_photos": "Fotos al núvol",
-  "setup_uninstall": "Per treure l’aplicació, obre Uninstall.cmd des del ZIP descomprimit."
+  "setup_uninstall": "Per treure l’aplicació, obre la configuració de Windows i ves a les aplicacions instal·lades."
 }

@@ -39,5 +39,5 @@
   "credits": "Crédits des illustrations",
   "caption_app": "Sauvegarde de photos",
   "caption_photos": "Photos dans le cloud",
-  "setup_uninstall": "Pour retirer l’application, ouvrez Uninstall.cmd dans le dossier décompressé."
+  "setup_uninstall": "Pour supprimer Photo Backup, ouvrez les paramètres de Windows, puis les applications installées."
 }

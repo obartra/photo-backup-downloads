@@ -39,5 +39,5 @@
   "credits": "Créditos das ilustrações",
   "caption_app": "Backup de fotos",
   "caption_photos": "Fotos na nuvem",
-  "setup_uninstall": "Para remover o aplicativo, abra Uninstall.cmd na pasta extraída."
+  "setup_uninstall": "Para remover o Photo Backup, abra as configurações do Windows e vá para Aplicativos instalados."
 }
