@@ -23,7 +23,7 @@ def main():
     tag = release["tag"]
     if not re.fullmatch(r"\d+\.\d+\.\d+", version) or tag not in {f"v{version}", f"preview-{version}"}:
         raise ValueError("The release tag must match the configured version.")
-    if release["asset"] != "Photo-Backup-Windows-x64.zip" or not isinstance(release["size"], int) or release["size"] < 1:
+    if release["asset"] not in {"Photo-Backup-Windows-x64.zip", f"Photo-Backup-{version}-Windows-x64.zip"} or not isinstance(release["size"], int) or release["size"] < 1:
         raise ValueError("Invalid installer name or size.")
 
     locales = {code: json.loads((ROOT / f"src/locales/{code}.json").read_text(encoding="utf-8")) for code in ROUTES}
