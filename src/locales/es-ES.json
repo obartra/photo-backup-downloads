@@ -33,7 +33,7 @@
   "setup_title": "Configúralo una sola vez.",
   "setup_requirements": "Necesitas un equipo con Windows x64, tu disco externo de fotos y una cuenta de Backblaze B2.",
   "setup_step_one": "Descarga y extrae el ZIP. Después abre Install.cmd.",
-  "setup_step_two": "Abre Ajustes y carga tu perfil o introduce los datos de Backblaze B2.",
+  "setup_step_two": "Pulsa el engranaje y carga tu perfil o introduce los datos de Backblaze B2.",
   "setup_step_three": "Vincula la carpeta de fotos y guarda los ajustes. Prueba a recuperar una foto tras la primera copia.",
   "release_notes": "Novedades de la versión",
   "credits": "Créditos de las ilustraciones"

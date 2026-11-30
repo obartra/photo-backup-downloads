@@ -33,7 +33,7 @@
   "setup_title": "Une seule configuration.",
   "setup_requirements": "Il vous faut un PC Windows x64, votre disque photo externe et un compte Backblaze B2.",
   "setup_step_one": "Téléchargez et décompressez le fichier ZIP, puis ouvrez Install.cmd.",
-  "setup_step_two": "Ouvrez les réglages et chargez votre profil ou saisissez vos identifiants Backblaze B2.",
+  "setup_step_two": "Cliquez sur la roue dentée et chargez votre profil ou saisissez vos identifiants Backblaze B2.",
   "setup_step_three": "Associez votre dossier photo et enregistrez. Essayez de récupérer une photo après la première sauvegarde.",
   "release_notes": "Notes de version",
   "credits": "Crédits des illustrations"

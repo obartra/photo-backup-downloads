@@ -33,7 +33,7 @@
   "setup_title": "Prepara-ho un sol cop.",
   "setup_requirements": "Et cal un ordinador amb Windows x64, el disc de fotos i un compte de Backblaze B2.",
   "setup_step_one": "Baixa i descomprimeix el ZIP. Després obre Install.cmd.",
-  "setup_step_two": "Obre els ajustos i carrega el perfil o introdueix les dades de Backblaze B2.",
+  "setup_step_two": "Prem la roda dentada i carrega el perfil o introdueix les dades de Backblaze B2.",
   "setup_step_three": "Enllaça la carpeta de fotos i desa els ajustos. Després de la primera còpia, prova de recuperar una foto.",
   "release_notes": "Novetats de la versió",
   "credits": "Crèdits de les il·lustracions"

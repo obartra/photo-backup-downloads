@@ -33,7 +33,7 @@
   "setup_title": "Configure uma vez.",
   "setup_requirements": "Você vai precisar de um PC com Windows x64, do seu HD externo e de uma conta Backblaze B2.",
   "setup_step_one": "Baixe e extraia o ZIP. Em seguida abra Install.cmd.",
-  "setup_step_two": "Abra Configurações e carregue seu perfil ou informe os dados do Backblaze B2.",
+  "setup_step_two": "Clique na engrenagem e carregue seu perfil ou informe os dados do Backblaze B2.",
   "setup_step_three": "Vincule a pasta de fotos e salve. Tente recuperar uma foto depois do primeiro backup.",
   "release_notes": "Notas da versão",
   "credits": "Créditos das ilustrações"

@@ -33,7 +33,7 @@
   "setup_title": "Set it up once.",
   "setup_requirements": "You’ll need a Windows x64 PC, your external photo drive and a Backblaze B2 account.",
   "setup_step_one": "Download and extract the ZIP, then run Install.cmd.",
-  "setup_step_two": "Open Settings and load your setup profile, or enter your Backblaze B2 details.",
+  "setup_step_two": "Select the gear and load your setup profile, or enter your Backblaze B2 details.",
   "setup_step_three": "Link your photo folder and save. Try restoring a photo after your first backup.",
   "release_notes": "Release notes",
   "credits": "Artwork credits"
