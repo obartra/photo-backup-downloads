@@ -97,7 +97,7 @@ Wait for **Backup complete**, then open **View photos**, choose a photo and save
 
 | To… | Do this |
 | --- | --- |
-| Back up new photos | Add them to the linked folder. The app watches for changes and also rescans periodically. There is no idle-drive wait. Reconnecting an unchanged, completed backup does not reread all its photo data. |
+| Back up new photos | Add them to the linked folder. The app watches for changes and also rescans periodically. New additions avoid the app’s repeated full-folder checks. Periodic safety scans still run, and the backup tool checks file details to build a complete restore point. There is no idle-drive wait. Reconnecting an unchanged, completed backup does not reread all its photo data. |
 | Leave it running | Close the window to keep it in the tray, near the Windows clock. **Quit** from the tray menu stops the app. |
 | Start at sign-in | Enable **Settings → Backup → Back up automatically when I sign in**. |
 | Pause or resume | Use the pause, resume or stop controls. Automatic backups wait until you resume. |
@@ -106,6 +106,7 @@ Wait for **Backup complete**, then open **View photos**, choose a photo and save
 | Change the language or look | Open **Settings → Appearance**. Choose a language and **Little Red Doghouse** or the compact **None** view. |
 | Ask your helper a question | Open **Settings → Alerts**, type a note and choose **Send message**. Alerts must already be configured. |
 | Remove the drive | Use Windows' **Safely Remove Hardware**. Windows handles ejection. |
+| Control automatic updates | **Settings → Updates → Update automatically** is on by default. Turn it off and save to stop background downloads and installation; you can still check manually. |
 | Get an update now | Open **Settings → Updates** and click **Check for updates**. Release downloads include the signed automatic-update settings. |
 
 You can browse cloud backups even when the original drive is unplugged. The cloud browser shows saved copies; your editable originals remain in the linked photo folder.
@@ -186,7 +187,7 @@ python3 build.py --check
 
 Edit `src/page.html` and the five `src/locales/*.json` catalogs, regenerate `docs/`, and commit the result. GitHub Pages serves `main` → `/docs`. Update `src/release.json` only after publishing the matching Windows ZIP.
 
-The screenshots are real WPF renders of the Windows 1.0.40 release, verified in all five languages on 1 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
+The screenshots are real WPF renders of the Windows 1.0.41 release, verified in all five languages on 1 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
 
 ```sh
 python3 scripts/import-screenshots.py /path/to/PhotoBackup-Interface
