@@ -51,6 +51,6 @@ python3 build.py
 python3 build.py --check
 ```
 
-The committed screenshots are real WPF renders of the updated interface in all five languages, captured by the [passing Windows workflow](https://github.com/obartra/photo-backup/actions/runs/46692491912). The importer also refreshes the doghouse theme preview.
+The committed screenshots are real WPF renders of the updated interface in all five languages, captured from the packaged Windows app on 1 December 2026 after its automated checks. The importer also refreshes the doghouse theme preview.
 
 See [artwork and icon credits](docs/assets/artwork-credits.txt).
