@@ -151,7 +151,7 @@ Your helper can include the alert destination in the setup file. In **Settings �
 
 Once connected, type up to **500 characters** and click **Send message** to send a personal note to the same destination. A failed send keeps the text available for retry; a successful send clears it. Notes are not saved in the automatic report queue.
 
-ntfy works with the existing alert setup. If you use the optional custom reporting server, update its worker to support personal messages. **Backups work without alerts.**
+ntfy works with the existing alert setup. If you use the optional custom reporting server, update its worker to support personal messages and the richer diagnostics. **Backups work without alerts.**
 
 <a id="help"></a>
 
@@ -165,6 +165,8 @@ ntfy works with the existing alert setup. If you use the optional custom reporti
 | File Explorer will not open the backup | Use the app's **View photos** browser and download a copy instead. |
 | A message will not send | Check the connection and alert setup. Keep the text and retry; ask your helper to check the service if needed. |
 | The original drive failed | Install on another Windows PC, connect with the same cloud settings and backup password, then recover the saved photos before linking a replacement folder. |
+
+For troubleshooting, open **Settings → Alerts → View diagnostics** and share the report ID with your helper. Automatic alerts include Windows/app details, backup progress, recent activity and error codes. They exclude photo names, folder paths, passwords and photo contents.
 
 To uninstall, use **Windows Settings → Apps → Installed apps → Photo Backup → Uninstall**, or run **Uninstall.cmd** from the extracted download.
 
