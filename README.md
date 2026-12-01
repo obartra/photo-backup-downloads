@@ -1,51 +1,190 @@
-# Photo Backup for Windows
+<p align="center">
+  <img src="docs/assets/photo-backup.png" width="96" height="96" alt="Photo Backup logo — a cloud with a check mark">
+</p>
 
-Photo Backup automatically keeps an encrypted, incremental copy of your photo folder in a private Backblaze B2 bucket. Keep editing your local library while the app runs in the background, then browse or recover a previous cloud copy when you need it.
+<h1 align="center">Photo Backup</h1>
 
-[Download Photo Backup](https://obartra.github.io/photo-backup-downloads/) · [Windows releases](https://github.com/obartra/photo-backup-downloads/releases)
+<p align="center">
+  <strong>Your photos, backed up. ☁️</strong><br>
+  An encrypted cloud copy of your photo folder, quietly kept up to date.<br>
+  <sub>Windows x64 · Backblaze B2 · English, Català, Español, Français & Português (Brasil)</sub>
+</p>
 
-![Photo Backup main window](docs/assets/house-en-US.webp)
+<p align="center">
+  <a href="https://obartra.github.io/photo-backup-downloads/"><strong>⬇️ Download for Windows</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/obartra/photo-backup-downloads/releases/latest">Latest release</a>
+  &nbsp;·&nbsp;
+  <a href="#share-configuration">Share a setup file</a>
+</p>
 
-## Features
+<p align="center">
+  <img src="docs/assets/house-en-US.webp" width="520" alt="Photo Backup showing a completed backup and the Little Red Doghouse illustration">
+</p>
 
-- Incremental backups upload changed data, with three verified restore points.
-- Little Red Doghouse shows a continuous photo-to-cloud animation during backups, using small thumbnails of uploaded photos. Choose **None** for a compact view.
-- The inline **Cloud photos** browser opens folders and photo previews on click, with search, breadcrumbs and keyboard navigation. The download icon saves a photo or folder.
-- **Open in File Explorer** browses cloud snapshots in Windows and downloads files on demand on compatible systems, with loading feedback during launch.
-- English, Catalan, Spanish, French and Brazilian Portuguese are available in Settings.
-- Backups start without an idle-drive wait. Folder monitoring picks up new photos automatically, including changes made during a backup.
-- Pause, resume and stop controls and visible retry countdowns keep the backup state clear. Windows handles drive ejection.
-- **Settings → Alerts → Send message** sends a personal note to the configured backup helper.
+Keep your original photos on your drive. Photo Backup saves an encrypted copy to your own private Backblaze B2 bucket, uploads changed data, and keeps **three successful backups** to browse or restore.
 
-![Cloud photos browser](docs/assets/photos-en-US.webp)
+📸 **Automatic backups** — new photos are picked up automatically, normally within 8 seconds. Changes made during a backup are picked up on the next pass.<br>
+🔒 **Private cloud storage** — your backup password unlocks the encrypted copy.<br>
+🗂️ **Easy recovery** — browse photos in the app, save a copy, or open a backup in Windows File Explorer.<br>
+💬 **A way to ask for help** — send a personal note to your backup helper from Settings.
 
-## Windows requirements and installation
+[What you need](#requirements) · [Set up](#setup) · [Everyday use](#everyday-use) · [Share configuration](#share-configuration) · [Help](#help)
 
-Use a Windows 10 (version 2004 or later) or Windows 11 x64 PC, a locally stored photo folder (typically on an external drive), and a Backblaze B2 account with a private bucket. The packaged app includes its .NET runtime and restic. Cloud Files support is needed for on-demand File Explorer integration; the inline browser and downloads remain available when it is unavailable.
+<a id="requirements"></a>
 
-1. Download the Windows x64 ZIP from [Releases](https://github.com/obartra/photo-backup-downloads/releases) and extract it.
-2. Run **Install.cmd**. Installation is per user.
-3. Open a setup profile or enter your B2 endpoint, bucket, application key and backup password.
-4. Link your photo folder and save. Leave the computer awake for the first backup.
+## 🧰 What you need
 
-Keep the backup password somewhere safe: it is required to recover your encrypted photos on another computer. The app can start at sign-in; closing its main window hides it to the tray.
+| You need | Details |
+| --- | --- |
+| A Windows PC | Windows 10 version 2004 or later, or Windows 11, on an x64 Intel/AMD PC. |
+| Your photo folder | An ordinary folder of local files, often on an external drive. It must be writable so the app can remember it. Copy or export photos from online-only storage or a managed photo library into this folder first. |
+| A cloud destination | A Backblaze **B2 Cloud Storage** account and a dedicated private bucket. A prepared setup file can already contain these details. |
+| Your backup password | The password for the encrypted cloud copy. Use the existing password when connecting to an existing backup. |
+| Time for the first copy | Internet access, the photo drive connected, and the computer awake. Allow local free space for temporary files and restored photos. |
 
-## Build the website
+**The download includes .NET and restic.** You do not need to install developer tools. Alerts are optional. On-demand File Explorer browsing needs Windows Cloud Files support; the app's own browser and downloads remain available without it.
 
-This repository contains the download website. The Windows application source and its `Build.ps1` build are maintained separately in the Photo Backup application repository.
+<a id="setup"></a>
 
-The site needs Python 3 and no third-party packages:
+## 🚀 Set up
+
+### 1. Install the app
+
+1. [Download the Windows ZIP](https://obartra.github.io/photo-backup-downloads/).
+2. Right-click it and choose **Extract All**.
+3. Open the extracted folder and double-click **Install.cmd**.
+4. Open **Photo Backup** from the desktop or Start menu.
+
+Installation is for your Windows user. Keep all the extracted files together while installing.
+
+### 2. Choose your setup path
+
+**Someone sent you a `.photobackup` setup file?** This is the easiest option:
+
+1. Double-click the file, or open **Settings → Setup files → Open setup file…**.
+2. Enter its passphrase if asked, then review the cloud bucket, alert destination and update destination.
+3. Choose your photo folder when prompted, or use **Settings → Backup → Link a folder…**.
+4. Click **Save**. Leave the drive connected and the PC awake for the first backup.
+
+**Setting everything up yourself?** Prepare Backblaze, then enter its details:
+
+1. In Backblaze, create a **dedicated private B2 bucket** and copy its S3 endpoint. [Backblaze's bucket setup guide](https://www.backblaze.com/docs/cloud-storage-developer-quick-start-guide) shows where to find it.
+2. Create a **standard application key** restricted to that bucket, with **Read and Write** access. Save both the **keyID** and **applicationKey** when shown. The app needs to list, read, write and delete backup objects. For a simple setup, leave the file-name prefix restriction empty. See [Backblaze's application-key guide](https://www.backblaze.com/docs/cloud-storage-create-and-manage-app-keys).
+3. In **Settings → Cloud access**, fill in these fields:
+
+   | App field | What to enter |
+   | --- | --- |
+   | B2 endpoint | Your bucket's endpoint, such as `https://s3.us-west-004.backblazeb2.com`. Use your own region; do not append the bucket name. |
+   | Private bucket | The exact bucket name. |
+   | Key ID | The application's `keyID`. |
+   | B2 key | The application's `applicationKey`. |
+   | Backup password | A strong, unique password for a new backup, or the original password for an existing backup. |
+
+4. Click **Check and set up cloud backup**. An empty repository is initialized automatically. The optional read-only Explorer key can stay empty.
+5. In **Settings → Backup**, choose **Link a folder…**, select your photo folder and click **Save**.
+
+> [!IMPORTANT]
+> Keep the **backup password** in your password manager. It is needed to recover the photos on another PC. Let Photo Backup manage its cloud files; do not add lifecycle rules that automatically delete live backup objects.
+
+### 3. Check your first backup
+
+Wait for **Backup complete**, then open **View photos**, choose a photo and save a copy. Open the saved file to check it. Once this works, you are ready for everyday use.
+
+<a id="everyday-use"></a>
+
+## 📸 Everyday use
+
+| To… | Do this |
+| --- | --- |
+| Back up new photos | Add them to the linked folder. The app watches for changes and also rescans periodically. There is no idle-drive wait. |
+| Leave it running | Close the window to keep it in the tray, near the Windows clock. **Quit** from the tray menu stops the app. |
+| Start at sign-in | Enable **Settings → Backup → Back up automatically when I sign in**. |
+| Pause or resume | Use the pause, resume or stop controls. Automatic backups wait until you resume. |
+| Find an older photo | Choose **View photos**, select a backup date, then click a folder or photo. Use search to find a name in the current folder. |
+| Recover a file or folder | Select it and use the **download icon** to save a copy. **Open in File Explorer** browses the same cloud backup on compatible PCs. |
+| Change the language or look | Open **Settings → Appearance**. Choose a language and **Little Red Doghouse** or the compact **None** view. |
+| Ask your helper a question | Open **Settings → Alerts**, type a note and choose **Send message**. Alerts must already be configured. |
+| Remove the drive | Use Windows' **Safely Remove Hardware**. Windows handles ejection. |
+| Get an update now | Open **Settings → Updates** and click **Check for updates**. Release downloads include the signed automatic-update settings. |
+
+You can browse cloud backups even when the original drive is unplugged. The cloud browser shows saved copies; your editable originals remain in the linked photo folder.
+
+<p align="center">
+  <img src="docs/assets/photos-en-US.webp" width="800" alt="Cloud photos browser with backup dates, folders, photo preview and download controls">
+</p>
+
+<a id="share-configuration"></a>
+
+## 📦 Save and share the configuration
+
+A **`.photobackup` setup file** lets you prepare the settings once and hand them to someone else. It contains the cloud credentials, backup password, language, appearance, start-at-sign-in preference, alert settings, update settings, cloud budget and optional drive picture.
+
+It **does not contain your photo library or backups**, and each PC chooses its own local photo folder.
+
+### Prepare the file — for the person helping
+
+1. Open **Settings** and check the cloud, appearance and optional alert settings.
+2. Open **Setup files → Save setup file…** and choose a filename, such as `Family photos.photobackup`.
+3. Protect it with a **separate passphrase of at least 12 characters**, then repeat the passphrase to confirm.
+4. Send the file privately. Share its passphrase separately, for example by phone.
+5. Keep the backup password in your password manager as well, so you can recover the photos later.
+
+### Use the file — for the person receiving it
+
+1. Install Photo Backup on the Windows PC.
+2. Open the `.photobackup` file and enter its passphrase.
+3. Review the destinations, choose the local photo folder and click **Save**.
+4. Leave the PC awake for the first backup, then restore a sample photo to check the setup.
+
+| Password | What it does |
+| --- | --- |
+| **Backup password** | Unlocks the encrypted photos in the cloud. Keep it for recovery. |
+| **Setup-file passphrase** | Unlocks the shared `.photobackup` file. It can be different from the backup password. |
+
+> [!NOTE]
+> Setup files contain passwords and access keys. **Save without a code** creates a file anyone holding it can read. A protected file is the better choice for sharing. After import, Windows protects the saved credentials for that user; you can remove the transferred file from the receiving PC.
+
+## 💬 Optional alerts and personal messages
+
+Your helper can include the alert destination in the setup file. In **Settings → Alerts**, choose **Send a test alert** and check that it reaches the intended person.
+
+Once connected, type up to **500 characters** and click **Send message** to send a personal note to the same destination. A failed send keeps the text available for retry; a successful send clears it. Notes are not saved in the automatic report queue.
+
+ntfy works with the existing alert setup. If you use the optional custom reporting server, update its worker to support personal messages. **Backups work without alerts.**
+
+<a id="help"></a>
+
+## 🛟 If something needs attention
+
+| What you see | What to check |
+| --- | --- |
+| Drive or folder missing | Reconnect the original drive and check the linked folder. A changed drive letter is handled automatically. |
+| Backup paused or stopped | Resume or start it to enable automatic backups again. |
+| Connection or cloud error | Check internet access, the B2 endpoint, key permissions, bucket and original backup password. Use **Retry now** when available. |
+| File Explorer will not open the backup | Use the app's **View photos** browser and download a copy instead. |
+| A message will not send | Check the connection and alert setup. Keep the text and retry; ask your helper to check the service if needed. |
+| The original drive failed | Install on another Windows PC, connect with the same cloud settings and backup password, then recover the saved photos before linking a replacement folder. |
+
+To uninstall, use **Windows Settings → Apps → Installed apps → Photo Backup → Uninstall**, or run **Uninstall.cmd** from the extracted download.
+
+---
+
+<details>
+<summary><strong>🛠️ For maintainers: website and screenshots</strong></summary>
+
+This repository contains the download website. The Windows application source is maintained separately.
+
+The website needs Python 3 and no third-party packages:
 
 ```sh
 python3 build.py
 python3 build.py --check
 ```
 
-Edit `src/page.html` and the five `src/locales/*.json` catalogs, then regenerate and commit `docs/`. GitHub Pages serves `main` → `/docs`; each language has its own URL and needs no JavaScript. Update `src/release.json` to point the download buttons at a published Windows ZIP.
+Edit `src/page.html` and the five `src/locales/*.json` catalogs, regenerate `docs/`, and commit the result. GitHub Pages serves `main` → `/docs`. Update `src/release.json` only after publishing the matching Windows ZIP.
 
-## Refresh application screenshots
-
-On Windows, build the updated app with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. The real WPF capture fixtures write PNGs to `%TEMP%/PhotoBackup-Interface` for all five languages. Review them, then import them here with Python and Pillow:
+The screenshots are real WPF renders of the Windows 1.0.36 release, verified in all five languages on 1 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
 
 ```sh
 python3 scripts/import-screenshots.py /path/to/PhotoBackup-Interface
@@ -53,6 +192,9 @@ python3 build.py
 python3 build.py --check
 ```
 
-The committed screenshots are real WPF renders of the updated interface in all five languages, verified against the packaged Windows 1.0.36 release on 1 December 2026 after its automated checks. The importer also refreshes the doghouse theme preview.
+</details>
 
-See [artwork and icon credits](docs/assets/artwork-credits.txt).
+<p align="center">
+  Made for keeping family photos safe. 💚<br>
+  <a href="docs/assets/artwork-credits.txt">Artwork and icon credits</a>
+</p>
