@@ -12,7 +12,7 @@
   "download": "Baixar para Windows",
   "stable_download_meta": "{version} · x64 · {size} MB",
   "download_meta": "Versão de teste {version} · x64 · {size} MB",
-  "main_alt": "O aplicativo mostra um backup concluído em 100% com o tema Casinha vermelha.",
+  "main_alt": "Backup de fotos com árvore de pastas expansível, galeria, ilustração e progresso do backup.",
   "benefits_label": "Recursos de backup",
   "automatic_title": "Roda em segundo plano",
   "automatic_copy": "Os backups começam sem esperar o disco ficar livre. Novas fotos são detectadas automaticamente.",
@@ -22,10 +22,10 @@
   "privacy_copy": "Use sua senha de backup para abrir a cópia particular na nuvem.",
   "restore_title": "Encontre a foto que você procura.",
   "restore_copy": "Escolha um dia salvo, clique em uma pasta para abri-la ou em uma miniatura para ver a foto e escolha Salvar uma cópia para recuperar o original.",
-  "restore_extra": "As miniaturas criptografadas carregam rapidamente. Cópias anteriores recebem as prévias em segundo plano. Você também pode abrir o backup no Explorador de Arquivos.",
+  "restore_extra": "As miniaturas são preparadas enquanto você navega. A janela principal mostra esse progresso separado do backup de fotos. Você também pode abrir uma cópia no Explorador de Arquivos.",
   "restore_alt": "Janela com pastas, fotos de exemplo e o botão Abrir no Explorador de Arquivos.",
   "themes_title": "Seu backup, do seu jeito.",
-  "themes_copy": "Escolha A casinha vermelha para uma animação contínua das fotos até a nuvem, ou Nenhum para uma visualização compacta com o progresso e os controles.",
+  "themes_copy": "Escolha Casinha vermelha para uma pequena ilustração animada ao lado das pastas, ou Nenhum para ocultá-la.",
   "theme_house": "A casinha vermelha",
   "setup_title": "Configure uma vez.",
   "setup_requirements": "Você vai precisar de um PC com Windows x64, do seu HD externo e de uma conta Backblaze B2.",
@@ -38,5 +38,5 @@
   "caption_photos": "Fotos na nuvem",
   "setup_uninstall": "Para remover o Photo Backup, abra as configurações do Windows e vá para Aplicativos instalados.",
   "theme_none": "Nenhum",
-  "theme_none_copy": "Apenas o progresso, o status e os controles."
+  "theme_none_copy": "Oculte a ilustração e mantenha a galeria e o progresso."
 }

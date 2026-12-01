@@ -26,7 +26,7 @@ Keep your original photos on your drive. Photo Backup saves an encrypted copy to
 
 📸 **Automatic backups** — new photos are picked up automatically, normally within 8 seconds. Changes made during a backup are picked up on the next pass.<br>
 🔒 **Private cloud storage** — your backup password unlocks the encrypted copy.<br>
-🗂️ **Easy recovery** — browse a thumbnail gallery in the app, save a copy, or open a backup in Windows File Explorer.<br>
+🗂️ **Easy recovery** — the main window shows your photo gallery, an expandable folder tree and backup progress. Save a copy or open a backup in Windows File Explorer.<br>
 💬 **A way to ask for help** — send a personal note to your backup helper from Settings.
 
 [What you need](#requirements) · [Set up](#setup) · [Everyday use](#everyday-use) · [Share configuration](#share-configuration) · [Help](#help)
@@ -103,7 +103,7 @@ Wait for **Backup complete**, then open **View photos**, choose a photo and save
 | Pause or resume | Use the pause, resume or stop controls. Automatic backups wait until you resume. |
 | Find an older photo | Choose **View photos**, select a backup date, then click a folder or photo. Use search to find a name in the current folder. |
 | Recover a file or folder | Select it and choose **Save a copy**. **Open in File Explorer** browses the same cloud backup on compatible PCs. |
-| Change the language or look | Open **Settings → Appearance**. Choose a language and **Little Red Doghouse** or the compact **None** view. |
+| Change the language or look | Open **Settings → Appearance**. Choose a language and **Little Red Doghouse**, or **None** to hide the illustration. |
 | Ask your helper a question | Open **Settings → Alerts**, type a note and choose **Send message**. Alerts must already be configured. |
 | Remove the drive | Use Windows' **Safely Remove Hardware**. Windows handles ejection. |
 | Control automatic updates | **Settings → Updates → Update automatically** is on by default. Turn it off and save to stop background downloads and installation; you can still check manually. |
@@ -111,7 +111,7 @@ Wait for **Backup complete**, then open **View photos**, choose a photo and save
 
 Today’s saved copy keeps updating as you add, edit or remove photos. The other slots preserve the latest two earlier backup days, so leaving Play on does not fill the history with tiny changes. Deleted photos disappear from today’s copy and remain recoverable in a retained earlier day.
 
-Small JPEG previews are encrypted in the same cloud backup. They appear in the gallery and load before the full original; saving a copy always downloads the original file. Existing retained copies gain previews gradually while the app is idle. Catch-up may download older originals to generate missing previews, needs local cache space (leaving 2 GB free for Windows and backups), and yields immediately to new backups. The animation uses the same image decoder at just 96 pixels. Unsupported or corrupt previews keep a file icon and the original remains recoverable.
+Small JPEG previews are stored as separate encrypted preview sets in the same cloud repository. They never appear as extra files in your photo folders or restored originals. They appear in the gallery and load before the full original; saving a copy always downloads the original file. Existing retained copies gain previews gradually while the app is idle, including while the gallery is open or the source drive is disconnected. The bottom status area shows preview preparation separately from the original backup, with recent thumbnails and a progress bar; unsupported images are counted rather than silently reported as ready. Catch-up may download older originals to generate missing previews, needs local cache space (leaving 2 GB free for Windows and backups), and yields immediately to new backups. The animation uses the same image decoder at just 96 pixels. Unsupported or corrupt previews keep a file icon and the original remains recoverable.
 
 You can browse cloud backups even when the original drive is unplugged. The cloud browser shows saved copies; your editable originals remain in the linked photo folder.
 
@@ -191,7 +191,7 @@ python3 build.py --check
 
 Edit `src/page.html` and the five `src/locales/*.json` catalogs, regenerate `docs/`, and commit the result. GitHub Pages serves `main` → `/docs`. Update `src/release.json` only after publishing the matching Windows ZIP.
 
-The screenshots are real WPF renders of the Windows 1.0.42 release, verified in all five languages on 1 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
+The screenshots are real WPF renders of the Windows 1.0.44 release, verified in all five languages on 1 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
 
 ```sh
 python3 scripts/import-screenshots.py /path/to/PhotoBackup-Interface

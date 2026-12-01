@@ -12,7 +12,7 @@
   "download": "Descargar para Windows",
   "stable_download_meta": "{version} · x64 · {size} MB",
   "download_meta": "Versión de prueba {version} · x64 · {size} MB",
-  "main_alt": "La aplicación Copia de fotos muestra una copia terminada al 100 por cien con el tema Casita roja.",
+  "main_alt": "Copia de fotos con árbol de carpetas desplegable, galería, ilustración y progreso de la copia.",
   "benefits_label": "Funciones de copia",
   "automatic_title": "Funciona en segundo plano",
   "automatic_copy": "Las copias empiezan sin esperar a que el disco esté libre. Las fotos nuevas se detectan automáticamente.",
@@ -22,10 +22,10 @@
   "privacy_copy": "La contraseña de la copia te permite abrirla.",
   "restore_title": "Encuentra la foto que buscas.",
   "restore_copy": "Elige un día guardado, haz clic en una carpeta para abrirla o en una miniatura para ver la foto, y elige Guardar una copia para recuperar el original.",
-  "restore_extra": "Las miniaturas cifradas se cargan rápido. Las copias anteriores reciben las vistas previas en segundo plano. También puedes abrir la copia en el Explorador de archivos.",
+  "restore_extra": "Las miniaturas se preparan mientras navegas. La ventana principal muestra su progreso separado de la copia de fotos. También puedes abrir una copia guardada en el Explorador de archivos.",
   "restore_alt": "Ventana con carpetas, fotos de ejemplo y el botón Abrir en el Explorador de archivos.",
   "themes_title": "Tu copia, a tu manera.",
-  "themes_copy": "Elige La casita roja para ver las fotos subir al cielo continuamente, o Ninguno para una vista compacta con el progreso y los controles.",
+  "themes_copy": "Elige Caseta roja para ver una pequeña ilustración animada junto a las carpetas, o Ninguno para ocultarla.",
   "theme_house": "La casita roja",
   "setup_title": "Configúralo una sola vez.",
   "setup_requirements": "Necesitas un equipo con Windows x64, tu disco externo de fotos y una cuenta de Backblaze B2.",
@@ -38,5 +38,5 @@
   "caption_photos": "Fotos en la nube",
   "setup_uninstall": "Para quitar Photo Backup, abre la configuración de Windows y ve a las aplicaciones instaladas.",
   "theme_none": "Ninguno",
-  "theme_none_copy": "Solo el progreso, el estado y los controles."
+  "theme_none_copy": "Oculta la ilustración y conserva la galería y el progreso."
 }

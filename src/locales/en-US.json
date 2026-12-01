@@ -12,7 +12,7 @@
   "download": "Download for Windows",
   "stable_download_meta": "{version} · x64 · {size} MB",
   "download_meta": "{version} preview · x64 · {size} MB",
-  "main_alt": "Photo Backup with the Little Red Doghouse illustration and backup status controls.",
+  "main_alt": "Photo Backup with an expandable folder tree, photo gallery, theme illustration and backup progress.",
   "benefits_label": "Backup features",
   "automatic_title": "Runs in the background",
   "automatic_copy": "Backups start without waiting for an idle drive. New photos are picked up automatically.",
@@ -22,10 +22,10 @@
   "privacy_copy": "Only your backup password can unlock your private cloud copy.",
   "restore_title": "Find the photo you need.",
   "restore_copy": "Choose a saved day, click a folder to open it or a thumbnail to view the photo, then choose Save a copy to recover the original.",
-  "restore_extra": "Encrypted thumbnails load quickly. Earlier saved copies gain previews in the background. You can also open the backup in File Explorer.",
+  "restore_extra": "Previews keep filling in while you browse. The main window shows their progress separately from your photo backup. You can also open a saved copy in File Explorer.",
   "restore_alt": "The app's Cloud photos window with sample folders and images and an Open in File Explorer button.",
   "themes_title": "Your backup, your view.",
-  "themes_copy": "Choose Little Red Doghouse for a continuous photo-to-cloud animation, or None for a compact view with progress and controls.",
+  "themes_copy": "Choose Little Red Doghouse for a small animated illustration beside your folders, or None to hide it.",
   "theme_house": "Little Red Doghouse",
   "setup_title": "Set it up once.",
   "setup_requirements": "You’ll need a Windows x64 PC, your external photo drive and a Backblaze B2 account.",
@@ -38,5 +38,5 @@
   "caption_photos": "Cloud photos",
   "setup_uninstall": "To remove Photo Backup, open Windows Settings, then Apps and Installed apps.",
   "theme_none": "None",
-  "theme_none_copy": "Only progress, status and controls."
+  "theme_none_copy": "Hide the illustration and keep the gallery and progress."
 }

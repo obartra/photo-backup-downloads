@@ -12,7 +12,7 @@
   "download": "Télécharger pour Windows",
   "stable_download_meta": "{version} · x64 · {size} Mo",
   "download_meta": "Version d’essai {version} · x64 · {size} Mo",
-  "main_alt": "L’application affiche une sauvegarde terminée à 100 % avec le thème Petite maison.",
+  "main_alt": "Sauvegarde de photos avec arborescence dépliable, galerie, illustration et progression de la sauvegarde.",
   "benefits_label": "Fonctionnalités",
   "automatic_title": "Tourne en arrière-plan",
   "automatic_copy": "Les sauvegardes démarrent sans attendre un disque inactif. Les nouvelles photos sont détectées automatiquement.",
@@ -22,10 +22,10 @@
   "privacy_copy": "Votre mot de passe de sauvegarde déverrouille votre copie privée.",
   "restore_title": "Retrouvez la photo que vous cherchez.",
   "restore_copy": "Choisissez un jour enregistré, cliquez sur un dossier pour l’ouvrir ou sur une miniature pour voir la photo, puis choisissez Enregistrer une copie pour récupérer l’original.",
-  "restore_extra": "Les miniatures chiffrées s’affichent rapidement. Les anciennes copies reçoivent leurs aperçus en arrière-plan. Vous pouvez aussi ouvrir la sauvegarde dans l’Explorateur de fichiers.",
+  "restore_extra": "Les aperçus se préparent pendant la navigation. La fenêtre principale affiche leur progression séparément de la sauvegarde des photos. Vous pouvez aussi ouvrir une copie dans l’Explorateur de fichiers.",
   "restore_alt": "Fenêtre montrant des dossiers, des photos d’exemple et le bouton Ouvrir dans l’Explorateur de fichiers.",
   "themes_title": "Votre sauvegarde, à votre façon.",
-  "themes_copy": "Choisissez La petite niche rouge pour une animation continue des photos vers le cloud, ou Aucun pour une vue compacte avec la progression et les commandes.",
+  "themes_copy": "Choisissez Niche rouge pour une petite illustration animée à côté des dossiers, ou Aucun pour la masquer.",
   "theme_house": "La petite niche rouge",
   "setup_title": "Une seule configuration.",
   "setup_requirements": "Il vous faut un PC Windows x64, votre disque photo externe et un compte Backblaze B2.",
@@ -38,5 +38,5 @@
   "caption_photos": "Photos dans le cloud",
   "setup_uninstall": "Pour supprimer Photo Backup, ouvrez les paramètres de Windows, puis les applications installées.",
   "theme_none": "Aucun",
-  "theme_none_copy": "Uniquement la progression, l’état et les commandes."
+  "theme_none_copy": "Masquez l’illustration tout en gardant la galerie et la progression."
 }
