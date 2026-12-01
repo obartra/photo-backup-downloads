@@ -100,7 +100,7 @@ Wait for **Backup complete**, then open **View photos**, choose a photo and save
 | Back up new photos | Add them to the linked folder. The app watches for changes and also rescans periodically. New additions avoid the app’s repeated full-folder checks. Periodic safety scans still run, and the backup tool checks file details to build a complete restore point. There is no idle-drive wait. Reconnecting an unchanged, completed backup does not reread all its photo data. |
 | Leave it running | Close the window to keep it in the tray, near the Windows clock. **Quit** from the tray menu stops the app. |
 | Start at sign-in | Enable **Settings → Backup → Back up automatically when I sign in**. |
-| Pause or resume | Use the pause, resume or stop controls. Automatic backups wait until you resume. |
+| Pause or resume | **Pause** holds automatic backups until you choose **Resume**. Already uploaded photos stay safe. |
 | Find an older photo | Choose **View photos**, select a backup date, then click a folder or photo. Use search to find a name in the current folder. |
 | Recover a file or folder | Select it and choose **Save a copy**. **Open in File Explorer** browses the same cloud backup on compatible PCs. |
 | Change the language or look | Open **Settings → Appearance**. Choose a language and **Little Red Doghouse**, or **None** to hide the illustration. |
@@ -165,7 +165,7 @@ ntfy works with the existing alert setup. If you use the optional custom reporti
 | What you see | What to check |
 | --- | --- |
 | Drive or folder missing | Reconnect the original drive and check the linked folder. A changed drive letter is handled automatically. |
-| Backup paused or stopped | Resume or start it to enable automatic backups again. |
+| Backup paused | Choose **Resume** to enable automatic backups again. |
 | Connection or cloud error | Check internet access, the B2 endpoint, key permissions, bucket and original backup password. Use **Retry now** when available. |
 | File Explorer will not open the backup | Use the app's **View photos** browser and download a copy instead. |
 | A message will not send | Check the connection and alert setup. Keep the text and retry; ask your helper to check the service if needed. |
@@ -191,7 +191,7 @@ python3 build.py --check
 
 Edit `src/page.html` and the five `src/locales/*.json` catalogs, regenerate `docs/`, and commit the result. GitHub Pages serves `main` → `/docs`. Update `src/release.json` only after publishing the matching Windows ZIP.
 
-The screenshots are real WPF renders of the Windows 1.0.44 release, verified in all five languages on 1 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
+The screenshots are real WPF renders of the Windows 1.0.45 release, verified in all five languages on 2 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
 
 ```sh
 python3 scripts/import-screenshots.py /path/to/PhotoBackup-Interface
