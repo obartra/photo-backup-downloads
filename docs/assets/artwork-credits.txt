@@ -2,10 +2,18 @@ Photo Backup artwork and icons
 
 Little Red Doghouse
 Original illustrated yard, red doghouse and cloud artwork created for Photo Backup.
-Photo thumbnails are generated locally from the user’s own backed-up images.
+Photo thumbnails are generated locally from the user’s own backed-up images and encrypted in the cloud backup.
 
 Interface icons
 Lucide Icons, version 0.468.0, ISC license.
 https://lucide.dev/
 https://github.com/lucide-icons/lucide/blob/0.468.0/LICENSE
 The app distributes the complete license in licenses/lucide-LICENSE.txt.
+
+Documentation screenshot sample photographs (CC0 1.0, public domain)
+“Somewhere in Cadaques”, Nicolas Vigier:
+https://commons.wikimedia.org/wiki/File:Somewhere_in_Cadaques.jpg
+“Rose (fleur)”, Wozart:
+https://commons.wikimedia.org/wiki/File:Rose_(fleur).jpg
+Reduced previews supplied by Wikimedia Commons. These are sample photos, not a user’s personal backup.
+https://creativecommons.org/publicdomain/zero/1.0/
