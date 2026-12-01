@@ -15,7 +15,7 @@
   "main_alt": "Photo Backup with the Little Red Doghouse illustration and backup status controls.",
   "benefits_label": "Backup features",
   "automatic_title": "Runs in the background",
-  "automatic_copy": "Link your drive once. Backups can start when you sign in.",
+  "automatic_copy": "Backups start without waiting for an idle drive. New photos are picked up automatically.",
   "versions_title": "Keeps three backups",
   "versions_copy": "Open an older copy if a photo was changed or removed.",
   "privacy_title": "Encrypted before upload",

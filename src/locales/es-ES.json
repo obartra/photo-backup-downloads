@@ -15,7 +15,7 @@
   "main_alt": "La aplicación Copia de fotos muestra una copia terminada al 100 por cien con el tema Casita roja.",
   "benefits_label": "Funciones de copia",
   "automatic_title": "Funciona en segundo plano",
-  "automatic_copy": "Vincula tu disco una vez. Las copias pueden empezar al iniciar sesión.",
+  "automatic_copy": "Las copias empiezan sin esperar a que el disco esté libre. Las fotos nuevas se detectan automáticamente.",
   "versions_title": "Conserva tres copias",
   "versions_copy": "Abre una copia anterior si cambiaste o borraste una foto.",
   "privacy_title": "Cifra las fotos antes de subirlas",

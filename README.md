@@ -13,7 +13,9 @@ Photo Backup automatically keeps an encrypted, incremental copy of your photo fo
 - The inline **Cloud photos** browser opens folders and photo previews on click, with search, breadcrumbs and keyboard navigation. The download icon saves a photo or folder.
 - **Open in File Explorer** browses cloud snapshots in Windows and downloads files on demand on compatible systems, with loading feedback during launch.
 - English, Catalan, Spanish, French and Brazilian Portuguese are available in Settings.
-- Pause, resume and stop controls, visible retry countdowns, and safe drive eject keep the backup state clear.
+- Backups start without an idle-drive wait. Folder monitoring picks up new photos automatically, including changes made during a backup.
+- Pause, resume and stop controls and visible retry countdowns keep the backup state clear. Windows handles drive ejection.
+- **Settings → Alerts → Send message** sends a personal note to the configured backup helper.
 
 ![Cloud photos browser](docs/assets/photos-en-US.webp)
 
@@ -51,6 +53,6 @@ python3 build.py
 python3 build.py --check
 ```
 
-The committed screenshots are real WPF renders of the updated interface in all five languages, verified against the packaged Windows 1.0.35 release on 1 December 2026 after its automated checks. The importer also refreshes the doghouse theme preview.
+The committed screenshots are real WPF renders of the updated interface in all five languages, verified against the packaged Windows 1.0.36 release on 1 December 2026 after its automated checks. The importer also refreshes the doghouse theme preview.
 
 See [artwork and icon credits](docs/assets/artwork-credits.txt).

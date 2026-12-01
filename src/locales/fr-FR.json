@@ -15,7 +15,7 @@
   "main_alt": "L’application affiche une sauvegarde terminée à 100 % avec le thème Petite maison.",
   "benefits_label": "Fonctionnalités",
   "automatic_title": "Tourne en arrière-plan",
-  "automatic_copy": "Associez votre disque une fois. Les sauvegardes peuvent se lancer à l’ouverture de votre session.",
+  "automatic_copy": "Les sauvegardes démarrent sans attendre un disque inactif. Les nouvelles photos sont détectées automatiquement.",
   "versions_title": "Conserve trois sauvegardes",
   "versions_copy": "Ouvrez une copie précédente si une photo a été modifiée ou supprimée.",
   "privacy_title": "Chiffre les photos avant l’envoi",

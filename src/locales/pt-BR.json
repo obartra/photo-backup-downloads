@@ -15,7 +15,7 @@
   "main_alt": "O aplicativo mostra um backup concluído em 100% com o tema Casinha vermelha.",
   "benefits_label": "Recursos de backup",
   "automatic_title": "Roda em segundo plano",
-  "automatic_copy": "Vincule seu HD uma vez. Os backups podem começar quando você entrar no Windows.",
+  "automatic_copy": "Os backups começam sem esperar o disco ficar livre. Novas fotos são detectadas automaticamente.",
   "versions_title": "Guarda três backups",
   "versions_copy": "Abra uma cópia anterior se uma foto tiver sido alterada ou apagada.",
   "privacy_title": "Criptografa antes do envio",
