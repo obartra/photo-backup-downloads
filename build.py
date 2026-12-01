@@ -52,10 +52,6 @@ def main():
             home="./", brand="Photo Backup", language_links="".join(links),
             download_url=f"{GITHUB}download/{tag}/{release['asset']}", release_url=f"{GITHUB}tag/{tag}",
         )
-        values["album_card"] = (
-            f'\n        <li><img src="{root}assets/theme-catalan-album.webp" width="467" height="305" alt="" loading="lazy">'
-            f'<span>{values["theme_album"]}</span></li>' if code == "ca-ES" else ""
-        )
         page = template.substitute(values)
         path = ROOT / "docs" / route / "index.html"
         if args.check:

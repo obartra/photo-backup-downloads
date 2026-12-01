@@ -21,15 +21,12 @@
   "privacy_title": "Criptografa antes do envio",
   "privacy_copy": "Use sua senha de backup para abrir a cópia particular na nuvem.",
   "restore_title": "Encontre a foto que você procura.",
-  "restore_copy": "Escolha uma data, navegue pelas pastas e abra uma foto para vê-la. Use Salvar uma cópia para recuperá-la.",
+  "restore_copy": "Escolha uma data, abra as pastas e clique em uma foto para visualizar. Use o botão de download para salvar uma cópia.",
   "restore_extra": "Use Abrir no Explorador de Arquivos para ver o mesmo backup no Windows.",
   "restore_alt": "Janela com pastas, fotos de exemplo e o botão Abrir no Explorador de Arquivos.",
-  "themes_title": "Três temas ilustrados.",
-  "themes_copy": "Escolha uma cena em Configurações e acompanhe as mudanças enquanto o backup avança.",
-  "theme_house": "Casinha vermelha",
-  "theme_paper": "Álbum de papel",
-  "theme_space": "Nuvem atômica",
-  "theme_album": "Álbum catalão",
+  "themes_title": "Seu backup, do seu jeito.",
+  "themes_copy": "Escolha A casinha vermelha para uma animação contínua das fotos até a nuvem, ou Nenhum para uma visualização compacta com o progresso e os controles.",
+  "theme_house": "A casinha vermelha",
   "setup_title": "Configure uma vez.",
   "setup_requirements": "Você vai precisar de um PC com Windows x64, do seu HD externo e de uma conta Backblaze B2.",
   "setup_step_one": "Baixe e extraia o ZIP. Em seguida abra Install.cmd.",
@@ -39,5 +36,7 @@
   "credits": "Créditos das ilustrações",
   "caption_app": "Backup de fotos",
   "caption_photos": "Fotos na nuvem",
-  "setup_uninstall": "Para remover o Photo Backup, abra as configurações do Windows e vá para Aplicativos instalados."
+  "setup_uninstall": "Para remover o Photo Backup, abra as configurações do Windows e vá para Aplicativos instalados.",
+  "theme_none": "Nenhum",
+  "theme_none_copy": "Apenas o progresso, o status e os controles."
 }

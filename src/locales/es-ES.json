@@ -21,15 +21,12 @@
   "privacy_title": "Cifra las fotos antes de subirlas",
   "privacy_copy": "La contraseña de la copia te permite abrirla.",
   "restore_title": "Encuentra la foto que buscas.",
-  "restore_copy": "Elige la fecha de una copia, abre las carpetas y mira la foto que buscas. Usa Guardar una copia para recuperarla.",
+  "restore_copy": "Elige una fecha, abre las carpetas y haz clic en una foto para verla. Usa el botón de descarga para guardar una copia.",
   "restore_extra": "También puedes usar Abrir en el Explorador de archivos para ver la misma copia en Windows.",
   "restore_alt": "Ventana con carpetas, fotos de ejemplo y el botón Abrir en el Explorador de archivos.",
-  "themes_title": "Tres temas ilustrados.",
-  "themes_copy": "Elige una escena en Ajustes y mira cómo cambia mientras se hace la copia.",
-  "theme_house": "Casita roja",
-  "theme_paper": "Álbum de papel",
-  "theme_space": "Nube atómica",
-  "theme_album": "Álbum catalán",
+  "themes_title": "Tu copia, a tu manera.",
+  "themes_copy": "Elige La casita roja para ver las fotos subir al cielo continuamente, o Ninguno para una vista compacta con el progreso y los controles.",
+  "theme_house": "La casita roja",
   "setup_title": "Configúralo una sola vez.",
   "setup_requirements": "Necesitas un equipo con Windows x64, tu disco externo de fotos y una cuenta de Backblaze B2.",
   "setup_step_one": "Descarga y extrae el ZIP. Después abre Install.cmd.",
@@ -39,5 +36,7 @@
   "credits": "Créditos de las ilustraciones",
   "caption_app": "Copia de fotos",
   "caption_photos": "Fotos en la nube",
-  "setup_uninstall": "Para quitar Photo Backup, abre la configuración de Windows y ve a las aplicaciones instaladas."
+  "setup_uninstall": "Para quitar Photo Backup, abre la configuración de Windows y ve a las aplicaciones instaladas.",
+  "theme_none": "Ninguno",
+  "theme_none_copy": "Solo el progreso, el estado y los controles."
 }

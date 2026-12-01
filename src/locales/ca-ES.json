@@ -21,15 +21,12 @@
   "privacy_title": "Xifra les fotos abans de pujar-les",
   "privacy_copy": "La contrasenya de la còpia et permet obrir-la.",
   "restore_title": "Retroba la foto que busques.",
-  "restore_copy": "Tria la data d’una còpia, obre les carpetes i mira la foto que busques. Prem Desa una còpia per recuperar-la.",
+  "restore_copy": "Tria una data, obre les carpetes i fes clic en una foto per veure-la. Prem el botó de baixada per desar-ne una còpia.",
   "restore_extra": "També pots prémer Obre a l’Explorador de fitxers per veure la mateixa còpia a Windows.",
   "restore_alt": "Finestra amb carpetes i fotos de mostra i el botó Obre a l’Explorador de fitxers.",
-  "themes_title": "Quatre temes il·lustrats.",
-  "themes_copy": "Tria una escena als ajustos i mira com canvia mentre es fa la còpia.",
+  "themes_title": "La còpia, a la teva manera.",
+  "themes_copy": "Tria La caseta vermella per veure les fotos pujar al núvol contínuament, o Cap per a una vista compacta amb el progrés i els controls.",
   "theme_house": "La caseta vermella",
-  "theme_paper": "Àlbum de paper",
-  "theme_space": "Núvol atòmic",
-  "theme_album": "Fem pinya",
   "setup_title": "Prepara-ho un sol cop.",
   "setup_requirements": "Et cal un ordinador amb Windows x64, el disc de fotos i un compte de Backblaze B2.",
   "setup_step_one": "Baixa i descomprimeix el ZIP. Després obre Install.cmd.",
@@ -39,5 +36,7 @@
   "credits": "Crèdits de les il·lustracions",
   "caption_app": "Còpia al núvol",
   "caption_photos": "Fotos al núvol",
-  "setup_uninstall": "Per treure l’aplicació, obre la configuració de Windows i ves a les aplicacions instal·lades."
+  "setup_uninstall": "Per treure l’aplicació, obre la configuració de Windows i ves a les aplicacions instal·lades.",
+  "theme_none": "Cap",
+  "theme_none_copy": "Només el progrés, l’estat i els controls."
 }

@@ -21,15 +21,12 @@
   "privacy_title": "Chiffre les photos avant l’envoi",
   "privacy_copy": "Votre mot de passe de sauvegarde déverrouille votre copie privée.",
   "restore_title": "Retrouvez la photo que vous cherchez.",
-  "restore_copy": "Choisissez une date, parcourez les dossiers et ouvrez une photo pour la voir. Cliquez sur Enregistrer une copie pour la récupérer.",
+  "restore_copy": "Choisissez une date, ouvrez les dossiers et cliquez sur une photo pour l’afficher. Utilisez le bouton de téléchargement pour enregistrer une copie.",
   "restore_extra": "Le bouton Ouvrir dans l’Explorateur de fichiers affiche la même sauvegarde dans Windows.",
   "restore_alt": "Fenêtre montrant des dossiers, des photos d’exemple et le bouton Ouvrir dans l’Explorateur de fichiers.",
-  "themes_title": "Trois thèmes illustrés.",
-  "themes_copy": "Choisissez une scène dans les réglages et regardez-la évoluer au fil de la sauvegarde.",
-  "theme_house": "Petite maison",
-  "theme_paper": "Album en papier",
-  "theme_space": "Nuage atomique",
-  "theme_album": "Album catalan",
+  "themes_title": "Votre sauvegarde, à votre façon.",
+  "themes_copy": "Choisissez La petite niche rouge pour une animation continue des photos vers le cloud, ou Aucun pour une vue compacte avec la progression et les commandes.",
+  "theme_house": "La petite niche rouge",
   "setup_title": "Une seule configuration.",
   "setup_requirements": "Il vous faut un PC Windows x64, votre disque photo externe et un compte Backblaze B2.",
   "setup_step_one": "Téléchargez et décompressez le fichier ZIP, puis ouvrez Install.cmd.",
@@ -39,5 +36,7 @@
   "credits": "Crédits des illustrations",
   "caption_app": "Sauvegarde de photos",
   "caption_photos": "Photos dans le cloud",
-  "setup_uninstall": "Pour supprimer Photo Backup, ouvrez les paramètres de Windows, puis les applications installées."
+  "setup_uninstall": "Pour supprimer Photo Backup, ouvrez les paramètres de Windows, puis les applications installées.",
+  "theme_none": "Aucun",
+  "theme_none_copy": "Uniquement la progression, l’état et les commandes."
 }
