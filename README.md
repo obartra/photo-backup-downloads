@@ -107,7 +107,7 @@ Wait for **Backup complete**, then open **View photos**, choose a photo and save
 | Ask your helper a question | Open **Settings → Alerts**, type a note and choose **Send message**. Alerts must already be configured. |
 | Remove the drive | Use Windows' **Safely Remove Hardware**. Windows handles ejection. |
 | Control automatic updates | **Settings → Updates → Update automatically** is on by default. Turn it off and save to stop background downloads and installation; you can still check manually. |
-| Get an update now | Open **Settings → Updates** and click **Check for updates**. Release downloads include the signed automatic-update settings. |
+| Get an update now | Open **Settings → Updates**, click **Check for updates**, then **Save**. When the backup is idle, the app installs the signed update and returns to the window or tray you were using. |
 
 Today’s saved copy keeps updating as you add, edit or remove photos. The other slots preserve the latest two earlier backup days, so leaving Play on does not fill the history with tiny changes. Deleted photos disappear from today’s copy and remain recoverable in a retained earlier day.
 
@@ -175,6 +175,8 @@ ntfy works with the existing alert setup. If you use the optional custom reporti
 
 For troubleshooting, open **Settings → Alerts → View diagnostics** and share the report ID with your helper. Automatic alerts include Windows/app details, backup progress, recent activity and error codes. They exclude photo names, folder paths, passwords and photo contents.
 
+If “connect the hard drive” appears unexpectedly, the diagnostics distinguish a volume Windows cannot identify, an attached drive that is not ready, and a missing/unreadable photo folder or pairing marker. Reports include Windows error codes, a short connection/recovery history and recent wake-from-sleep timing. Update failures go privately to your configured alert destination and do not show an error popup.
+
 To uninstall, use **Windows Settings → Apps → Installed apps → Photo Backup → Uninstall**, or run **Uninstall.cmd** from the extracted download.
 
 ---
@@ -193,7 +195,7 @@ python3 build.py --check
 
 Edit `src/page.html` and the five `src/locales/*.json` catalogs, regenerate `docs/`, and commit the result. GitHub Pages serves `main` → `/docs`. Update `src/release.json` only after publishing the matching Windows ZIP.
 
-The screenshots are real WPF renders of the Windows 1.0.47 release, verified in all five languages on 2 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
+The screenshots are real WPF renders of the Windows 1.0.48 release, verified in all five languages on 2 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
 
 ```sh
 python3 scripts/import-screenshots.py /path/to/PhotoBackup-Interface
