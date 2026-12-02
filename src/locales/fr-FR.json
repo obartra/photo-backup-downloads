@@ -22,7 +22,7 @@
   "privacy_copy": "Votre mot de passe de sauvegarde déverrouille votre copie privée.",
   "restore_title": "Retrouvez la photo que vous cherchez.",
   "restore_copy": "Choisissez Voir les photos pour agrandir cette même fenêtre. Choisissez un jour de sauvegarde, puis un dossier ou une photo. Affichez ou masquez l’arborescence et l’aperçu, et faites glisser les séparateurs pour ajuster leur largeur. Enregistrer une copie télécharge l’original ; Télécharger toute la copie récupère toute la journée enregistrée.",
-  "restore_extra": "Les photos affichent leur nom dans le cadre ; les vidéos affichent leur durée et s’animent au survol ou à la sélection. Les archives ZIP, documents, feuilles de calcul, fichiers audio et de code ont des icônes distinctes. Les téléchargements peuvent être suspendus et repris même après un redémarrage. Le retour à la sauvegarde rétablit la fenêtre compacte, même après l’avoir agrandie.",
+  "restore_extra": "Les photos affichent leur nom dans le cadre ; les vidéos affichent leur durée et s’animent au survol ou à la sélection. Les ZIP s’ouvrent comme des dossiers avec une icône de fermeture éclair ; Télécharger le ZIP enregistre l’archive complète. Documents, feuilles de calcul, fichiers audio et de code ont des icônes distinctes. Les téléchargements peuvent être suspendus et repris même après un redémarrage. Le retour à la sauvegarde rétablit la fenêtre compacte, même après l’avoir agrandie.",
   "restore_alt": "La même fenêtre agrandie en galerie, avec les dossiers directement sous chaque jour de sauvegarde.",
   "themes_title": "Votre sauvegarde, à votre façon.",
   "themes_copy": "Choisissez Niche rouge pour une illustration animée pendant la sauvegarde, ou Aucun pour la masquer.",

@@ -117,6 +117,10 @@ Downloads show progress and verify the original contents before making the finis
 
 Folder tiles show up to three photos from inside, including nested folders, and reveal a little more on hover or keyboard focus. Photo tiles use a Polaroid-style frame with the filename printed in the border. Documents, spreadsheets, presentations, ZIP and other archives, audio and code files have distinct icons. Hidden preview panes keep a download action in the toolbar.
 
+ZIP files have a zipper icon and open like folders, so you can browse their photos and video previews. **Download ZIP** saves the complete original archive, including when you select a photo inside it. ZIP browsing becomes available after the app has prepared the archive from your connected photo drive.
+
+In **Settings → Appearance**, turn **Hide known file extensions** on or off. Search and downloads always use the original filenames; files with otherwise identical names keep their extensions visible.
+
 Windows housekeeping files (`Thumbs.db`, `desktop.ini`, `ehthumbs.db` and `ehthumbs_vista.db`, including differently cased names) are excluded from new backups and full/folder downloads. Actual hidden photos and documents are preserved. Existing cloud snapshots are unchanged by this policy.
 
 Photos appear directly in the gallery. Videos show their duration and animate on hover or selection; reduced motion keeps a still image. Files that cannot be opened inside the app can still be downloaded in full. Browsing stays quiet while the app prepares images in the background. If only thumbnails are being uploaded, the bottom bar shows **Uploading thumbnails…** until that upload finishes.
@@ -202,7 +206,7 @@ python3 build.py --check
 
 Edit `src/page.html` and the five `src/locales/*.json` catalogs, regenerate `docs/`, and commit the result. GitHub Pages serves `main` → `/docs`. Update `src/release.json` only after publishing the matching Windows ZIP.
 
-The screenshots are real WPF renders of the Windows 1.0.52 release, verified in all five languages on 2 December 2026. To refresh them, build on Windows with `Build.ps1`, run `publish/PhotoBackup.exe --self-test-ui`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
+The screenshots are real WPF renders of the Windows 1.0.53 release, verified in all five languages on 2 December 2026. To refresh them, build on Windows with `Build.ps1`, run `publish/PhotoBackup.exe --self-test-ui`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
 
 ```sh
 python3 scripts/import-screenshots.py /path/to/PhotoBackup-Interface

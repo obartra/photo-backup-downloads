@@ -22,7 +22,7 @@
   "privacy_copy": "La contraseña de la copia te permite abrirla.",
   "restore_title": "Encuentra la foto que buscas.",
   "restore_copy": "Elige Ver fotos para ampliar esta misma ventana. Elige un día de copia y después una carpeta o foto. Muestra u oculta el árbol de carpetas y la vista previa, y arrastra los separadores para ajustar el ancho. Guardar una copia descarga el original; Descargar copia completa recupera todo el día guardado.",
-  "restore_extra": "Las fotos muestran el nombre en el marco; los vídeos muestran su duración y se animan al pasar el ratón o seleccionarlos. Los archivos ZIP, documentos, hojas de cálculo, audio y código tienen iconos diferentes. Puedes pausar y reanudar las descargas incluso después de reiniciar la app. Volver a la copia recupera la ventana compacta, también si estaba maximizada.",
+  "restore_extra": "Las fotos muestran el nombre en el marco; los vídeos muestran su duración y se animan al pasar el ratón o seleccionarlos. Los ZIP se abren como carpetas con un icono de cremallera; Descargar ZIP guarda el archivo completo. Documentos, hojas de cálculo, audio y código tienen iconos diferentes. Puedes pausar y reanudar las descargas incluso después de reiniciar la app. Volver a la copia recupera la ventana compacta, también si estaba maximizada.",
   "restore_alt": "La misma ventana ampliada en una galería, con las carpetas directamente bajo cada día de copia.",
   "themes_title": "Tu copia, a tu manera.",
   "themes_copy": "Elige Casita roja para ver una ilustración animada durante la copia, o Ninguno para ocultarla.",
