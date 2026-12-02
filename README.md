@@ -98,22 +98,28 @@ Wait for **Backup complete**, then open **View photos**, choose a photo and save
 | To… | Do this |
 | --- | --- |
 | Back up new photos | Add them to the linked folder. The app watches for changes and also rescans periodically. New additions avoid the app’s repeated full-folder checks. Periodic safety scans still run, and the backup tool checks file details to build a complete restore point. There is no idle-drive wait. Reconnecting an unchanged, completed backup does not reread all its photo data. |
-| Leave it running | Close the window to keep it in the tray, near the Windows clock. **Quit** from the tray menu stops the app. |
+| Leave it running | Syncing starts automatically whenever the app is open and setup is complete. Close the window to keep it in the tray, near the Windows clock. **Quit** from the tray menu stops the app. |
 | Start at sign-in | Enable **Settings → Backup → Back up automatically when I sign in**. |
-| Pause or resume | **Pause** holds automatic backups until you choose **Resume**. Already uploaded photos stay safe. |
 | Find an older photo | Choose **View photos**, select a backup date, then click a folder or photo. Use search to find a name in the current folder. |
+| Arrange the gallery | Use the folder-tree and preview buttons to show or hide either pane. Drag the grip between panes to resize them. The app remembers the layout. The folder tree uses the full sidebar height; long paths have a menu of parent folders. Going back restores the compact home view, including after maximizing the gallery. |
 | Recover a file or folder | Select it and choose **Save a copy**. **Open in File Explorer** browses the same cloud backup on compatible PCs. |
+| Download an entire backup | Choose a saved day, then **Download entire copy**, and choose a destination folder. Choose the same folder to resume its matching unfinished copy, or a different folder to start fresh. No original drive is needed. |
+| Continue an interrupted download | Choose **Resume download** in **View photos**. You can pause, close the app, or restart Windows without throwing away saved download data. |
 | Change the language or look | Open **Settings → Appearance**. Choose a language and **Little Red Doghouse**, or **None** to hide the illustration. |
 | Ask your helper a question | Open **Settings → Alerts**, type a note and choose **Send message**. Alerts must already be configured. |
 | Remove the drive | Use Windows' **Safely Remove Hardware**. Windows handles ejection. |
 | Control automatic updates | **Settings → Updates → Update automatically** is on by default. Turn it off and save to stop background downloads and installation; you can still check manually. |
 | Get an update now | Open **Settings → Updates**, click **Check for updates**, then **Save**. When the backup is idle, the app installs the signed update and returns to the window or tray you were using. |
 
-Today’s saved copy keeps updating as you add, edit or remove photos. The other slots preserve the latest two earlier backup days, so leaving Play on does not fill the history with tiny changes. Deleted photos disappear from today’s copy and remain recoverable in a retained earlier day.
+Today’s saved copy keeps updating as you add, edit or remove photos. The other slots preserve the latest two earlier backup days, so leaving the app running does not fill the history with tiny changes. Deleted photos disappear from today’s copy and remain recoverable in a retained earlier day.
 
-Small JPEG previews are stored as separate encrypted preview sets in the same cloud repository. They never appear as extra files in your photo folders or restored originals. They appear in the gallery and load before the full original; saving a copy always downloads the original file. Existing retained copies gain previews gradually while the app is idle, including while the gallery is open or the source drive is disconnected. The bottom status area shows preview preparation separately from the original backup, with recent thumbnails and a progress bar; unsupported images are counted rather than silently reported as ready. Catch-up uses matching local originals for the latest completed backup, checks their size and modification time while holding a read lock, and falls back to batched cloud reads for changed or missing files. Earlier days reuse unchanged previews; older edited originals are read from their saved cloud version. Work continues between batches and yields to new backups. It needs local cache space (leaving 2 GB free for Windows and backups), and yields immediately to new backups. The animation uses the same image decoder at just 96 pixels. Unsupported or corrupt previews keep a file icon and the original remains recoverable.
+Downloads show progress and verify the original contents before making the finished folder available through **Open downloaded copy**. Resuming rechecks the saved data and downloads missing or damaged parts. It can take time to read a large partial download, but it does not need to download every file again. Unfinished data stays inside a separate `.photo-backup-….partial` folder in your chosen destination; keep it until the download completes. **Cancel download** removes that unfinished data and leaves completed folders alone. The app protects the source revision from its own daily cleanup while a download is unfinished. Keep the destination connected, leave enough space for the uncompressed originals, and use a filesystem that supports your largest videos (FAT32 has a 4 GB file limit).
 
-Videos get a small animated preview when Windows can decode the matching local original. A duration badge identifies videos; hover a tile or select it to cycle through 4–12 sampled frames. Preview generation targets 200 KB and never exceeds 500 KB per video, reducing quality, dimensions or frame count when needed. It runs after original backups and yields to new work. It never downloads original videos just to generate previews: connect the source drive to backfill missing ones. Unsupported clips keep their file icon and can still be saved in full. Previews are encrypted separately from originals, work without the drive once uploaded, and follow the same daily history and edit/delete rules. Reduced motion keeps a still image; hidden or minimized windows stop animating.
+Folder tiles show up to three photos from inside, including nested folders, and reveal a little more on hover or keyboard focus. Photo tiles use a Polaroid-style frame with the filename printed in the border. Documents, spreadsheets, presentations, ZIP and other archives, audio and code files have distinct icons. Hidden preview panes keep a download action in the toolbar.
+
+Windows housekeeping files (`Thumbs.db`, `desktop.ini`, `ehthumbs.db` and `ehthumbs_vista.db`, including differently cased names) are excluded from new backups and full/folder downloads. Actual hidden photos and documents are preserved. Existing cloud snapshots are unchanged by this policy.
+
+Photos appear directly in the gallery. Videos show their duration and animate on hover or selection; reduced motion keeps a still image. Files that cannot be opened inside the app can still be downloaded in full. Browsing stays quiet while the app prepares images in the background. If only thumbnails are being uploaded, the bottom bar shows **Uploading thumbnails…** until that upload finishes.
 
 You can browse cloud backups even when the original drive is unplugged. The cloud browser shows saved copies; your editable originals remain in the linked photo folder.
 
@@ -149,6 +155,8 @@ It **does not contain your photo library or backups**, and each PC chooses its o
 | **Backup password** | Unlocks the encrypted photos in the cloud. Keep it for recovery. |
 | **Setup-file passphrase** | Unlocks the shared `.photobackup` file. It can be different from the backup password. |
 
+Forgot the setup-file passphrase? On a Windows PC where Photo Backup is still configured, open **Settings → Setup files → Save setup file…** and protect the new file with a new passphrase. The configured app uses its saved credentials, so exporting a replacement does not rebuild or change the cloud backup.
+
 > [!NOTE]
 > Setup files contain passwords and access keys. **Save without a code** creates a file anyone holding it can read. A protected file is the better choice for sharing. After import, Windows protects the saved credentials for that user; you can remove the transferred file from the receiving PC.
 
@@ -167,7 +175,6 @@ ntfy works with the existing alert setup. If you use the optional custom reporti
 | What you see | What to check |
 | --- | --- |
 | Drive or folder missing | Reconnect the original drive and check the linked folder. A changed drive letter is handled automatically. |
-| Backup paused | Choose **Resume** to enable automatic backups again. |
 | Connection or cloud error | Check internet access, the B2 endpoint, key permissions, bucket and original backup password. Use **Retry now** when available. |
 | File Explorer will not open the backup | Use the app's **View photos** browser and download a copy instead. |
 | A message will not send | Check the connection and alert setup. Keep the text and retry; ask your helper to check the service if needed. |
@@ -195,7 +202,7 @@ python3 build.py --check
 
 Edit `src/page.html` and the five `src/locales/*.json` catalogs, regenerate `docs/`, and commit the result. GitHub Pages serves `main` → `/docs`. Update `src/release.json` only after publishing the matching Windows ZIP.
 
-The screenshots are real WPF renders of the Windows 1.0.48 release, verified in all five languages on 2 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
+The screenshots are real WPF renders of the Windows 1.0.52 release, verified in all five languages on 2 December 2026. To refresh them, build on Windows with `Build.ps1`, run `publish/PhotoBackup.exe --self-test-ui`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
 
 ```sh
 python3 scripts/import-screenshots.py /path/to/PhotoBackup-Interface
