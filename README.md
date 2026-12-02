@@ -184,7 +184,7 @@ ntfy works with the existing alert setup. If you use the optional custom reporti
 | A message will not send | Check the connection and alert setup. Keep the text and retry; ask your helper to check the service if needed. |
 | The original drive failed | Install on another Windows PC, connect with the same cloud settings and backup password, then recover the saved photos before linking a replacement folder. |
 
-For troubleshooting, open **Settings → Alerts → View diagnostics** and share the report ID with your helper. Automatic alerts include Windows/app details, backup progress, recent activity and error codes. They exclude photo names, folder paths, passwords and photo contents.
+Crash reports are sent automatically to the configured alert destination, with offline delivery retried later. There is no report to export or error popup to dismiss. For other troubleshooting, open **Settings → Alerts → View diagnostics** and share the report ID with your helper. Automatic alerts include Windows/app details, backup progress, recent activity and error codes. They exclude photo names, folder paths, passwords and photo contents.
 
 If “connect the hard drive” appears unexpectedly, the diagnostics distinguish a volume Windows cannot identify, an attached drive that is not ready, and a missing/unreadable photo folder or pairing marker. Reports include Windows error codes, a short connection/recovery history and recent wake-from-sleep timing. Update failures go privately to your configured alert destination and do not show an error popup.
 
