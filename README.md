@@ -26,7 +26,7 @@ Keep your original photos on your drive. Photo Backup saves an encrypted copy to
 
 📸 **Automatic backups** — new photos are picked up automatically, normally within 8 seconds. Changes made during a backup are picked up on the next pass.<br>
 🔒 **Private cloud storage** — your backup password unlocks the encrypted copy.<br>
-🗂️ **Easy recovery** — the main window shows your photo gallery, an expandable folder tree and backup progress. Save a copy or open a backup in Windows File Explorer.<br>
+🗂️ **Easy recovery** — **View photos** expands the same window into a gallery, with folders directly under each saved backup day. Go back to return to the compact illustration and progress. Save a copy or open a backup in Windows File Explorer.<br>
 💬 **A way to ask for help** — send a personal note to your backup helper from Settings.
 
 [What you need](#requirements) · [Set up](#setup) · [Everyday use](#everyday-use) · [Share configuration](#share-configuration) · [Help](#help)
@@ -111,7 +111,7 @@ Wait for **Backup complete**, then open **View photos**, choose a photo and save
 
 Today’s saved copy keeps updating as you add, edit or remove photos. The other slots preserve the latest two earlier backup days, so leaving Play on does not fill the history with tiny changes. Deleted photos disappear from today’s copy and remain recoverable in a retained earlier day.
 
-Small JPEG previews are stored as separate encrypted preview sets in the same cloud repository. They never appear as extra files in your photo folders or restored originals. They appear in the gallery and load before the full original; saving a copy always downloads the original file. Existing retained copies gain previews gradually while the app is idle, including while the gallery is open or the source drive is disconnected. The bottom status area shows preview preparation separately from the original backup, with recent thumbnails and a progress bar; unsupported images are counted rather than silently reported as ready. Catch-up may download older originals to generate missing previews, needs local cache space (leaving 2 GB free for Windows and backups), and yields immediately to new backups. The animation uses the same image decoder at just 96 pixels. Unsupported or corrupt previews keep a file icon and the original remains recoverable.
+Small JPEG previews are stored as separate encrypted preview sets in the same cloud repository. They never appear as extra files in your photo folders or restored originals. They appear in the gallery and load before the full original; saving a copy always downloads the original file. Existing retained copies gain previews gradually while the app is idle, including while the gallery is open or the source drive is disconnected. The bottom status area shows preview preparation separately from the original backup, with recent thumbnails and a progress bar; unsupported images are counted rather than silently reported as ready. Catch-up uses matching local originals for the latest completed backup, checks their size and modification time while holding a read lock, and falls back to batched cloud reads for changed or missing files. Earlier days reuse unchanged previews; older edited originals are read from their saved cloud version. Work continues between batches and yields to new backups. It needs local cache space (leaving 2 GB free for Windows and backups), and yields immediately to new backups. The animation uses the same image decoder at just 96 pixels. Unsupported or corrupt previews keep a file icon and the original remains recoverable.
 
 You can browse cloud backups even when the original drive is unplugged. The cloud browser shows saved copies; your editable originals remain in the linked photo folder.
 
@@ -191,7 +191,7 @@ python3 build.py --check
 
 Edit `src/page.html` and the five `src/locales/*.json` catalogs, regenerate `docs/`, and commit the result. GitHub Pages serves `main` → `/docs`. Update `src/release.json` only after publishing the matching Windows ZIP.
 
-The screenshots are real WPF renders of the Windows 1.0.45 release, verified in all five languages on 2 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
+The screenshots are real WPF renders of the Windows 1.0.46 release, verified in all five languages on 2 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
 
 ```sh
 python3 scripts/import-screenshots.py /path/to/PhotoBackup-Interface
