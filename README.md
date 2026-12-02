@@ -113,6 +113,8 @@ Today’s saved copy keeps updating as you add, edit or remove photos. The other
 
 Small JPEG previews are stored as separate encrypted preview sets in the same cloud repository. They never appear as extra files in your photo folders or restored originals. They appear in the gallery and load before the full original; saving a copy always downloads the original file. Existing retained copies gain previews gradually while the app is idle, including while the gallery is open or the source drive is disconnected. The bottom status area shows preview preparation separately from the original backup, with recent thumbnails and a progress bar; unsupported images are counted rather than silently reported as ready. Catch-up uses matching local originals for the latest completed backup, checks their size and modification time while holding a read lock, and falls back to batched cloud reads for changed or missing files. Earlier days reuse unchanged previews; older edited originals are read from their saved cloud version. Work continues between batches and yields to new backups. It needs local cache space (leaving 2 GB free for Windows and backups), and yields immediately to new backups. The animation uses the same image decoder at just 96 pixels. Unsupported or corrupt previews keep a file icon and the original remains recoverable.
 
+Videos get a small animated preview when Windows can decode the matching local original. A duration badge identifies videos; hover a tile or select it to cycle through 4–12 sampled frames. Preview generation targets 200 KB and never exceeds 500 KB per video, reducing quality, dimensions or frame count when needed. It runs after original backups and yields to new work. It never downloads original videos just to generate previews: connect the source drive to backfill missing ones. Unsupported clips keep their file icon and can still be saved in full. Previews are encrypted separately from originals, work without the drive once uploaded, and follow the same daily history and edit/delete rules. Reduced motion keeps a still image; hidden or minimized windows stop animating.
+
 You can browse cloud backups even when the original drive is unplugged. The cloud browser shows saved copies; your editable originals remain in the linked photo folder.
 
 <p align="center">
@@ -191,7 +193,7 @@ python3 build.py --check
 
 Edit `src/page.html` and the five `src/locales/*.json` catalogs, regenerate `docs/`, and commit the result. GitHub Pages serves `main` → `/docs`. Update `src/release.json` only after publishing the matching Windows ZIP.
 
-The screenshots are real WPF renders of the Windows 1.0.46 release, verified in all five languages on 2 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
+The screenshots are real WPF renders of the Windows 1.0.47 release, verified in all five languages on 2 December 2026. To refresh them, build on Windows with `Build.ps1`, set `PHOTO_BACKUP_CAPTURE_UI=1`, and run `publish/PhotoBackup.exe --self-test`. Import the PNG captures from `%TEMP%/PhotoBackup-Interface` with Python and Pillow:
 
 ```sh
 python3 scripts/import-screenshots.py /path/to/PhotoBackup-Interface

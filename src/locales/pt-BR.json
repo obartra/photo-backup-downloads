@@ -22,7 +22,7 @@
   "privacy_copy": "Use sua senha de backup para abrir a cópia particular na nuvem.",
   "restore_title": "Encontre a foto que você procura.",
   "restore_copy": "Escolha Ver fotos para ampliar esta mesma janela. Abra um dia de backup e depois uma pasta ou miniatura. Salvar uma cópia recupera o original. Voltar ao backup retorna à ilustração.",
-  "restore_extra": "As miniaturas usam os originais locais correspondentes, sem baixar as fotos novamente. Versões antigas ou ausentes são lidas da nuvem em lotes. O progresso continua visível e você também pode abrir uma cópia no Explorador.",
+  "restore_extra": "As miniaturas usam os originais locais correspondentes, sem baixar as fotos novamente. Versões antigas ou ausentes são lidas da nuvem em lotes. O progresso continua visível e você também pode abrir uma cópia no Explorador. Os vídeos mostram a duração e animam ao passar o mouse ou selecionar. As prévias usam originais locais correspondentes, ocupam no máximo 500 KB cada e nunca baixam os vídeos originais apenas para gerá-las.",
   "restore_alt": "A mesma janela ampliada em uma galeria, com pastas diretamente sob cada dia de backup.",
   "themes_title": "Seu backup, do seu jeito.",
   "themes_copy": "Escolha Casinha vermelha para uma ilustração animada durante o backup, ou Nenhum para ocultá-la.",

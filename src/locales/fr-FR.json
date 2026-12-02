@@ -22,7 +22,7 @@
   "privacy_copy": "Votre mot de passe de sauvegarde déverrouille votre copie privée.",
   "restore_title": "Retrouvez la photo que vous cherchez.",
   "restore_copy": "Choisissez Voir les photos pour agrandir cette même fenêtre. Ouvrez un jour de sauvegarde, puis un dossier ou une miniature. Enregistrer une copie récupère l’original. Retour à la sauvegarde revient à l’illustration.",
-  "restore_extra": "Les aperçus utilisent les originaux locaux correspondants, sans retélécharger les photos. Les versions anciennes ou absentes sont lues dans le cloud par lots. La progression reste visible et vous pouvez aussi ouvrir une copie dans l’Explorateur.",
+  "restore_extra": "Les aperçus utilisent les originaux locaux correspondants, sans retélécharger les photos. Les versions anciennes ou absentes sont lues dans le cloud par lots. La progression reste visible et vous pouvez aussi ouvrir une copie dans l’Explorateur. Les vidéos affichent leur durée et s’animent au survol ou à la sélection. Les aperçus utilisent les originaux locaux correspondants, occupent au maximum 500 Ko chacun et ne téléchargent jamais les vidéos originales uniquement pour les créer.",
   "restore_alt": "La même fenêtre agrandie en galerie, avec les dossiers directement sous chaque jour de sauvegarde.",
   "themes_title": "Votre sauvegarde, à votre façon.",
   "themes_copy": "Choisissez Niche rouge pour une illustration animée pendant la sauvegarde, ou Aucun pour la masquer.",

@@ -22,7 +22,7 @@
   "privacy_copy": "La contraseña de la copia te permite abrirla.",
   "restore_title": "Encuentra la foto que buscas.",
   "restore_copy": "Elige Ver fotos para ampliar esta misma ventana. Abre un día de copia y después una carpeta o miniatura. Guardar una copia recupera el original. Volver a la copia vuelve a la ilustración.",
-  "restore_extra": "Las miniaturas se generan con los originales locales coincidentes, sin volver a descargar las fotos. Las versiones antiguas o ausentes se leen de la nube por lotes. El progreso sigue visible y también puedes abrir una copia en el Explorador.",
+  "restore_extra": "Las miniaturas se generan con los originales locales coincidentes, sin volver a descargar las fotos. Las versiones antiguas o ausentes se leen de la nube por lotes. El progreso sigue visible y también puedes abrir una copia en el Explorador. Los vídeos muestran su duración y se animan al pasar el ratón o seleccionarlos. Las vistas previas usan originales locales coincidentes, ocupan como máximo 500 KB cada una y no descargan los vídeos originales solo para generarlas.",
   "restore_alt": "La misma ventana ampliada en una galería, con las carpetas directamente bajo cada día de copia.",
   "themes_title": "Tu copia, a tu manera.",
   "themes_copy": "Elige Casita roja para ver una ilustración animada durante la copia, o Ninguno para ocultarla.",
