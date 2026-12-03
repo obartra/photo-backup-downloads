@@ -121,6 +121,8 @@ The expanded browser keeps navigation and backup status compact so the folder gr
 
 ZIP files have a zipper icon and open like folders, so you can browse their photos and video previews. **Download ZIP** saves the complete original archive, including when you select a photo inside it. ZIP browsing becomes available after the app has prepared the archive from your connected photo drive.
 
+PDFs show their first page. Text, Markdown, CSV and source files show a readable excerpt. Word, Excel, PowerPoint and OpenDocument files use an embedded preview when present, or a content excerpt; legacy Office files can use a Windows-provided thumbnail when available. These are quick previews, so download the original for its complete layout and contents. No Office installation is needed for DOCX, XLSX or PPTX previews. Existing backups gain previews from matching files on the connected source drive, including documents inside ZIPs. The app stores previews separately and encrypted, and never downloads original documents just to create them.
+
 In **Settings → Appearance**, turn **Hide known file extensions** on or off. Search and downloads always use the original filenames; files with otherwise identical names keep their extensions visible.
 
 Windows housekeeping files (`Thumbs.db`, `desktop.ini`, `ehthumbs.db` and `ehthumbs_vista.db`, including differently cased names) are excluded from new backups and full/folder downloads. Actual hidden photos and documents are preserved. Existing cloud snapshots are unchanged by this policy.
