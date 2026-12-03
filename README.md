@@ -132,7 +132,9 @@ Apple photo-sync folders (`iPod Photo Cache` and `iPad Photo Cache`) are exclude
 
 Photos appear directly in the gallery. Videos show their duration and animate on hover or selection; reduced motion keeps a still image. Files that cannot be opened inside the app can still be downloaded in full. Browsing stays quiet while the app prepares images in the background. If only thumbnails are being uploaded, the bottom bar shows **Uploading thumbnails…** until that upload finishes.
 
-You can browse cloud backups even when the original drive is unplugged. The cloud browser shows saved copies; your editable originals remain in the linked photo folder.
+You can browse cloud backups even when the original drive is unplugged. With the linked drive connected, right-click a photo, folder or ZIP in the latest saved copy to **Rename** or **Delete** its original; folders and ZIPs have the same menu in the tree. Deletion asks for confirmation and uses Windows’ Recycle Bin where supported. The app syncs the change into the current backup and keeps older saved days. Older copies and files inside ZIPs stay read-only.
+
+Below the preview, compact details show file type, size, last modified date and location from the saved listing, without downloading the original. Unknown details are omitted.
 
 <p align="center">
   <img src="docs/assets/photos-en-US.webp" width="800" alt="Cloud photos browser with backup dates, folders, photo preview and download controls">
