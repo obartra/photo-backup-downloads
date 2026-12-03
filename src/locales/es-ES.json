@@ -15,7 +15,7 @@
   "main_alt": "Vista compacta de Copia de fotos con la ilustración, el estado y el botón Ver fotos.",
   "benefits_label": "Funciones de copia",
   "automatic_title": "Funciona en segundo plano",
-  "automatic_copy": "La app sincroniza automáticamente mientras está abierta y la configuración está completa. Detecta las fotos nuevas sin tener que pulsar ningún botón.",
+  "automatic_copy": "La app sincroniza automáticamente mientras está abierta y la configuración está completa. Detecta las fotos nuevas sin tener que pulsar ningún botón. Las cachés de fotos de Apple reconocidas se omiten y se limpian de las copias antiguas durante el mantenimiento en reposo; el disco original no se modifica.",
   "versions_title": "Guarda tres días de copias",
   "versions_copy": "La copia de hoy se va actualizando. Las otras dos conservan días de copia anteriores.",
   "privacy_title": "Cifra las fotos antes de subirlas",

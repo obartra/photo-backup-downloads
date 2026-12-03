@@ -15,7 +15,7 @@
   "main_alt": "Photo Backup’s compact illustration view with backup status and a View photos button.",
   "benefits_label": "Backup features",
   "automatic_title": "Runs in the background",
-  "automatic_copy": "Syncing runs automatically whenever the app is open and setup is complete. New photos are picked up automatically.",
+  "automatic_copy": "Syncing runs automatically whenever the app is open and setup is complete. New photos are picked up automatically. Recognized Apple photo caches are skipped and cleaned from older copies during idle maintenance; the original drive stays unchanged.",
   "versions_title": "Keeps three backup days",
   "versions_copy": "Today’s copy keeps updating. The other two slots preserve earlier backup days.",
   "privacy_title": "Encrypted before upload",

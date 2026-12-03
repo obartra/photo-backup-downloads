@@ -15,7 +15,7 @@
   "main_alt": "Vue compacte de Sauvegarde de photos avec illustration, état et bouton Voir les photos.",
   "benefits_label": "Fonctionnalités",
   "automatic_title": "Tourne en arrière-plan",
-  "automatic_copy": "La synchronisation est automatique tant que l’app est ouverte et configurée. Les nouvelles photos sont détectées sans cliquer sur un bouton.",
+  "automatic_copy": "La synchronisation est automatique tant que l’app est ouverte et configurée. Les nouvelles photos sont détectées sans cliquer sur un bouton. Les caches photo Apple reconnus sont exclus et nettoyés des anciennes copies pendant la maintenance au repos ; le disque d’origine reste inchangé.",
   "versions_title": "Garde trois jours de sauvegarde",
   "versions_copy": "La copie du jour se met à jour. Les deux autres conservent des jours de sauvegarde antérieurs.",
   "privacy_title": "Chiffre les photos avant l’envoi",

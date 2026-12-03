@@ -15,7 +15,7 @@
   "main_alt": "Vista compacta do Backup de fotos com ilustração, status e botão Ver fotos.",
   "benefits_label": "Recursos de backup",
   "automatic_title": "Roda em segundo plano",
-  "automatic_copy": "A sincronização é automática enquanto o app está aberto e configurado. Novas fotos são detectadas sem precisar apertar nenhum botão.",
+  "automatic_copy": "A sincronização é automática enquanto o app está aberto e configurado. Novas fotos são detectadas sem precisar apertar nenhum botão. Os caches de fotos da Apple reconhecidos são ignorados e removidos das cópias antigas durante a manutenção em repouso; a unidade original permanece inalterada.",
   "versions_title": "Guarda três dias de backup",
   "versions_copy": "A cópia de hoje continua sendo atualizada. As outras duas preservam dias anteriores de backup.",
   "privacy_title": "Criptografa antes do envio",

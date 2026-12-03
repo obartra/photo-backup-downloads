@@ -127,6 +127,9 @@ In **Settings → Appearance**, turn **Hide known file extensions** on or off. S
 
 Windows housekeeping files (`Thumbs.db`, `desktop.ini`, `ehthumbs.db` and `ehthumbs_vista.db`, including differently cased names) are excluded from new backups and full/folder downloads. Actual hidden photos and documents are preserved. Existing cloud snapshots are unchanged by this policy.
 
+Apple photo-sync folders (`iPod Photo Cache` and `iPad Photo Cache`) are excluded when they contain only recognized cache data. A similarly named folder containing ordinary photos or documents stays in the backup. After a successful backup, idle maintenance also cleans recognized caches from existing cloud copies, preserves their dates and photo/ZIP previews, and reclaims unused space. It defers copies needed by browsing or unfinished downloads, resumes safely after interruption, and gives new backups priority. Copies containing only cached images are preserved. Nothing is deleted from the original drive, and cleanup does not re-upload the photo library.
+
+
 Photos appear directly in the gallery. Videos show their duration and animate on hover or selection; reduced motion keeps a still image. Files that cannot be opened inside the app can still be downloaded in full. Browsing stays quiet while the app prepares images in the background. If only thumbnails are being uploaded, the bottom bar shows **Uploading thumbnails…** until that upload finishes.
 
 You can browse cloud backups even when the original drive is unplugged. The cloud browser shows saved copies; your editable originals remain in the linked photo folder.

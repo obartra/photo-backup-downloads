@@ -15,7 +15,7 @@
   "main_alt": "Vista compacta de Còpia al núvol amb la il·lustració, el progrés i el botó Veure les fotos.",
   "benefits_label": "Què fa l’aplicació",
   "automatic_title": "Fa còpies tota sola",
-  "automatic_copy": "L’app sincronitza automàticament mentre està oberta i la configuració és completa. Detecta les fotos noves sense haver de prémer cap botó.",
+  "automatic_copy": "L’app sincronitza automàticament mentre està oberta i la configuració és completa. Detecta les fotos noves sense haver de prémer cap botó. Les memòries cau de fotos d’Apple reconegudes s’ometen i es netegen de les còpies antigues durant el manteniment en repòs; el disc original no es modifica.",
   "versions_title": "Guarda tres dies de còpies",
   "versions_copy": "La còpia d’avui es va actualitzant. Les altres dues conserven dies de còpia anteriors.",
   "privacy_title": "Xifra les fotos abans de pujar-les",
