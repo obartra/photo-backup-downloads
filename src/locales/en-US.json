@@ -21,7 +21,7 @@
   "privacy_title": "Encrypted before upload",
   "privacy_copy": "Only your backup password can unlock your private cloud copy.",
   "restore_title": "Find the photo you need.",
-  "restore_copy": "Choose View photos to expand this same window. Pick a backup day, then a folder or photo. Show or hide the folder tree and preview, and drag between panes to resize them. Save a copy downloads the original; Download entire copy recovers the whole saved day.",
+  "restore_copy": "Choose View photos to expand this same window. Pick a backup day, then a folder or photo. Show or hide the folder tree and preview, and drag between panes to resize them. Save a copy downloads the original; use the ⋯ menu to download the entire saved day or open File Explorer. Backup activity stays in a slim footer.",
   "restore_extra": "Photos have filename borders; videos show their duration and play on hover or selection. ZIPs open like folders with a zipper icon; Download ZIP saves the complete archive. Documents, spreadsheets, audio and code files have distinct icons. Pause and resume downloads even after restarting the app. Back to backup returns to the compact illustration, including from a maximized window.",
   "restore_alt": "The same window expanded into a gallery, with folders directly under each saved backup day.",
   "themes_title": "Your backup, your view.",
